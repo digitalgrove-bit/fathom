@@ -1,0 +1,196 @@
+/* Fathom Popup Styles */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 320px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  color: #333;
+  background: #fff;
+}
+
+.cr-popup {
+  padding: 16px;
+}
+
+.cr-popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.cr-popup-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.cr-settings-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #666;
+  padding: 4px;
+}
+
+.cr-settings-btn:hover {
+  color: #333;
+}
+
+.cr-screen {
+  margin-bottom: 8px;
+}
+
+/* Setup form */
+.cr-setup-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.cr-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.cr-input:focus {
+  outline: none;
+  border-color: #4a90d9;
+  box-shadow: 0 0 0 2px rgba(74, 144, 217, 0.2);
+}
+
+.cr-privacy-note {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.cr-error {
+  font-size: 12px;
+  color: #d32f2f;
+  margin-bottom: 8px;
+}
+
+/* Buttons */
+.cr-btn {
+  width: 100%;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.cr-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cr-btn-primary {
+  background: #b87333;
+  color: white;
+}
+
+.cr-btn-primary:hover:not(:disabled) {
+  background: #a0622d;
+}
+
+.cr-btn-export {
+  background: #fff;
+  color: #b87333;
+  border: 1px solid #b87333;
+  margin-top: 12px;
+}
+
+.cr-btn-export:hover:not(:disabled) {
+  background: #fdf6ee;
+}
+
+.cr-btn-secondary {
+  background: #f0f0f0;
+  color: #333;
+  margin-top: 8px;
+}
+
+.cr-btn-secondary:hover:not(:disabled) {
+  background: #e0e0e0;
+}
+
+.cr-link-btn {
+  background: none;
+  border: none;
+  color: #d32f2f;
+  font-size: 12px;
+  cursor: pointer;
+  margin-top: 8px;
+  padding: 0;
+}
+
+.cr-link-btn:hover {
+  text-decoration: underline;
+}
+
+/* Scan info */
+.cr-scan-info {
+  margin-bottom: 12px;
+}
+
+.cr-term-count {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.cr-domain {
+  font-size: 12px;
+  color: #888;
+}
+
+/* Terms list */
+.cr-section-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 12px 0 8px;
+  padding-top: 12px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.cr-terms-list ul {
+  list-style: none;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.cr-terms-list li {
+  padding: 4px 0;
+  font-size: 13px;
+  cursor: pointer;
+  color: #1a6fa5;
+}
+
+.cr-terms-list li:hover {
+  text-decoration: underline;
+  color: #4fc3f7;
+}
+
+.cr-term-check {
+  color: #b87333;
+}

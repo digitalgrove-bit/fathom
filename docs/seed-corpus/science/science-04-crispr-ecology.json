@@ -1,0 +1,96 @@
+{
+  "id": "science-04",
+  "source_url": "https://www.nature.com/articles/d41586-023-gene-drives-ecology",
+  "domain": "science",
+  "description": "Nature news feature on gene drives for controlling invasive species and their ecological risks",
+
+  "skeleton": {
+    "title": "Gene Drives: Engineering Evolution to Save Ecosystems",
+    "url": "https://www.nature.com/articles/d41586-023-gene-drives-ecology",
+    "headings": [
+      "Gene Drives: Engineering Evolution",
+      "What Is a Gene Drive?",
+      "How CRISPR-Based Gene Drives Work",
+      "Suppression vs. Modification Drives",
+      "Target Malaria: Mosquito Population Suppression",
+      "Invasive Species on Islands",
+      "Ecological Risk Assessment",
+      "Resistance Evolution",
+      "Daisy Chain Drives: A Containment Strategy",
+      "Regulatory and Ethical Frameworks"
+    ],
+    "intro_paragraphs": [
+      "Gene drives are genetic systems that bias their own inheritance, spreading through a population far faster than normal Mendelian genetics would allow. While a standard gene has a 50% chance of being passed to each offspring, a gene drive can achieve near-100% inheritance, potentially spreading through an entire wild population within a few generations.",
+      "CRISPR-based gene drives work by encoding both the desired gene and the CRISPR machinery (Cas9 plus a guide RNA) at the same location in the genome. In offspring that inherit the drive on only one chromosome, the CRISPR system cuts the non-drive chromosome and the cell's repair machinery copies the drive to both chromosomes — converting heterozygotes to homozygotes.",
+      "The technology has generated both excitement and concern. Proponents see it as a powerful tool for eliminating malaria-carrying mosquitoes and removing invasive species from vulnerable ecosystems. Critics warn that self-propagating genetic modifications could have irreversible ecological consequences."
+    ],
+    "meta_description": "How CRISPR-based gene drives could eliminate invasive species and disease-carrying mosquitoes, and the ecological risks of self-propagating genetic modifications."
+  },
+
+  "sample_chunk": "The ecological risk of gene drives centers on trophic cascades — the ripple effects that occur when one species in a food web is suppressed or eliminated. Removing mosquito species from an ecosystem could affect the birds, bats, fish, and aquatic insects that feed on them, as well as the plants they pollinate. Modeling studies suggest that suppression of Anopheles gambiae specifically — the primary malaria vector in sub-Saharan Africa — would have limited ecological impact because other mosquito species would fill the niche, but this remains contested. Resistance evolution is another concern: natural selection favors individuals with mutations at the guide RNA target site that prevent the drive from cutting, and these resistance alleles can spread through the population, eventually neutralizing the drive. Daisy chain drives address the containment problem by splitting the drive into multiple dependent elements — each element drives the next, but the chain's base element follows normal Mendelian inheritance, causing the drive to lose momentum and eventually disappear from the population after a set number of generations.",
+
+  "expected_classification": {
+    "domain": "genetics / conservation biology",
+    "audience_level": "intermediate-advanced",
+    "key_themes": ["gene drives", "invasive species", "ecological risk", "CRISPR"]
+  },
+
+  "expected_terms": [
+    {
+      "term": "trophic cascades",
+      "expansion": null,
+      "definition": "Chain reactions through a food web when one species is added or removed. Like toppling the first domino — removing a prey species affects its predators, which affects their prey, and so on up and down the food chain.",
+      "in_context": "In this article, trophic cascades are the primary ecological concern with gene drives — suppressing mosquito populations could ripple through ecosystems, affecting the birds, bats, and fish that eat them.",
+      "must_detect": true
+    },
+    {
+      "term": "Mendelian inheritance",
+      "expansion": null,
+      "definition": "The standard rules of genetic inheritance where each parent contributes one copy of each gene, giving offspring a 50/50 chance of inheriting either version. Named after Gregor Mendel, who discovered these patterns by breeding pea plants.",
+      "in_context": "In this article, Mendelian inheritance is the normal baseline that gene drives override — instead of the standard 50% chance of being inherited, gene drives achieve near-100% inheritance by actively copying themselves.",
+      "must_detect": true
+    },
+    {
+      "term": "heterozygotes",
+      "expansion": null,
+      "definition": "Organisms that carry two different versions of a gene — one from each parent. In the context of gene drives, a heterozygote has the drive on one chromosome but not the other, which triggers the drive's self-copying mechanism.",
+      "in_context": "In this article, heterozygotes are the critical intermediate state — offspring that inherit the gene drive from only one parent are converted to homozygotes when the CRISPR machinery copies the drive to both chromosomes.",
+      "must_detect": true
+    },
+    {
+      "term": "homozygotes",
+      "expansion": null,
+      "definition": "Organisms that carry two identical copies of a gene — the same version from both parents. Gene drives work by converting heterozygotes (one copy) into homozygotes (two copies), ensuring the drive is passed to all offspring.",
+      "in_context": "In this article, converting heterozygotes to homozygotes is the core mechanism of gene drives — the CRISPR system ensures every individual ends up with two copies of the drive, guaranteeing it passes to all offspring.",
+      "must_detect": true
+    },
+    {
+      "term": "resistance alleles",
+      "expansion": null,
+      "definition": "Naturally occurring gene variants that happen to block the gene drive's cutting mechanism. Because individuals with these variants survive while drive-carrying individuals may not reproduce as well, natural selection can spread these resistance variants through the population.",
+      "in_context": "In this article, resistance alleles are mutations at the CRISPR target site that prevent the drive from cutting — natural selection favors these variants, potentially neutralizing the gene drive over time.",
+      "must_detect": true
+    },
+    {
+      "term": "daisy chain drives",
+      "expansion": null,
+      "definition": "A safety-engineered version of gene drives that is designed to run out of steam and disappear from a population after several generations. The drive is split into linked pieces where each piece powers the next, but the foundation piece follows normal inheritance — so the chain gradually falls apart.",
+      "in_context": "In this article, daisy chain drives are the proposed solution to gene drive containment — by splitting the drive into dependent elements with a Mendelian base, the drive self-limits and disappears after a set number of generations.",
+      "must_detect": true
+    },
+    {
+      "term": "guide RNA",
+      "expansion": null,
+      "definition": "A short, custom-designed molecule that acts as a GPS for the CRISPR cutting enzyme — it guides the Cas9 protein to the exact location in the DNA that needs to be cut. Scientists design the guide RNA to match the specific gene they want to target.",
+      "in_context": "In this article, the guide RNA target site is where resistance can evolve — mutations at this location prevent the CRISPR system from recognizing and cutting the DNA, blocking the gene drive mechanism.",
+      "must_detect": true
+    },
+    {
+      "term": "niche",
+      "expansion": null,
+      "definition": "The specific role a species plays in its ecosystem — what it eats, where it lives, when it's active, and how it interacts with other species. If one species is removed, another may fill its niche, taking over its ecological role.",
+      "in_context": "In this article, the niche concept supports the argument that suppressing Anopheles gambiae would have limited ecological impact because other mosquito species would fill the same ecological role.",
+      "must_detect": true
+    }
+  ]
+}

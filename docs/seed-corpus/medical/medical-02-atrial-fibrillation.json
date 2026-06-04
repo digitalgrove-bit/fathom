@@ -1,0 +1,105 @@
+{
+  "id": "medical-02",
+  "source_url": "https://www.mayoclinic.org/diseases-conditions/atrial-fibrillation/symptoms-causes/syc-20350624",
+  "domain": "medical",
+  "description": "Mayo Clinic patient-facing article on atrial fibrillation diagnosis and treatment",
+
+  "skeleton": {
+    "title": "Atrial Fibrillation (AFib) — Symptoms, Causes, and Treatment",
+    "url": "https://www.mayoclinic.org/diseases-conditions/atrial-fibrillation/symptoms-causes/syc-20350624",
+    "headings": [
+      "Atrial Fibrillation (AFib)",
+      "Overview",
+      "Symptoms",
+      "When to See a Doctor",
+      "Causes",
+      "Risk Factors",
+      "Complications",
+      "Diagnosis",
+      "Treatment",
+      "Rate Control vs. Rhythm Control",
+      "Catheter Ablation",
+      "Blood Thinners and Stroke Prevention"
+    ],
+    "intro_paragraphs": [
+      "Atrial fibrillation (AFib) is an irregular and often rapid heart rhythm that can lead to blood clots in the heart. It increases the risk of stroke, heart failure, and other heart-related complications.",
+      "During atrial fibrillation, the heart's two upper chambers (the atria) beat chaotically and out of sync with the two lower chambers (the ventricles). The electrical signals that normally coordinate heartbeats become disorganized, causing the atria to quiver instead of contracting effectively.",
+      "Many people with AFib have no symptoms. Others may experience heart palpitations, shortness of breath, fatigue, or dizziness. Treatment focuses on controlling the heart rate, restoring normal rhythm, and preventing blood clots."
+    ],
+    "meta_description": "Atrial fibrillation (AFib) causes an irregular heartbeat that increases stroke risk. Learn about symptoms, causes, diagnosis, and treatment options."
+  },
+
+  "sample_chunk": "Your doctor may recommend rate control or rhythm control strategies depending on your symptoms and overall health. Rate control medications such as beta-blockers or calcium channel blockers slow the ventricular rate without necessarily restoring normal sinus rhythm. Rhythm control uses antiarrhythmic drugs like flecainide or amiodarone to restore and maintain normal heart rhythm. For patients who don't respond to medication, catheter ablation may be recommended — a minimally invasive procedure where thin, flexible tubes are threaded through blood vessels to the heart, and radiofrequency energy or cryotherapy is used to create small scars in heart tissue that block the abnormal electrical signals causing AFib. Your doctor will also assess your CHA₂DS₂-VASc score to determine your stroke risk and whether anticoagulant therapy is needed.",
+
+  "expected_classification": {
+    "domain": "cardiology / cardiac arrhythmias",
+    "audience_level": "general",
+    "key_themes": ["atrial fibrillation", "heart rhythm", "stroke prevention", "treatment options"]
+  },
+
+  "expected_terms": [
+    {
+      "term": "beta-blockers",
+      "expansion": null,
+      "definition": "Medications that slow down the heart rate by blocking the effects of adrenaline on the heart. They make the heart beat more slowly and with less force, reducing the workload on the heart.",
+      "in_context": "In this article, beta-blockers are one type of rate control medication used to slow the heart rate in AFib patients without necessarily fixing the irregular rhythm itself.",
+      "must_detect": true
+    },
+    {
+      "term": "calcium channel blockers",
+      "expansion": null,
+      "definition": "Medications that relax blood vessels and slow the heart rate by preventing calcium from entering heart and blood vessel muscle cells. Without calcium, these cells contract less forcefully.",
+      "in_context": "In this article, calcium channel blockers are used alongside beta-blockers as a rate control strategy to slow the ventricular rate in AFib.",
+      "must_detect": true
+    },
+    {
+      "term": "sinus rhythm",
+      "expansion": null,
+      "definition": "The normal, regular heartbeat pattern controlled by the heart's natural pacemaker (the sinus node). When your heart is in sinus rhythm, it beats in the steady, coordinated pattern that a healthy heart should have.",
+      "in_context": "In this article, restoring normal sinus rhythm is the goal of rhythm control strategies — getting the heart back to its regular, coordinated beating pattern.",
+      "must_detect": true
+    },
+    {
+      "term": "antiarrhythmic drugs",
+      "expansion": null,
+      "definition": "Medications designed to correct or prevent abnormal heart rhythms by affecting the electrical signals that control heartbeat patterns.",
+      "in_context": "In this article, antiarrhythmic drugs like flecainide and amiodarone are the medication-based approach to restoring and maintaining normal heart rhythm in AFib patients.",
+      "must_detect": true
+    },
+    {
+      "term": "catheter ablation",
+      "expansion": null,
+      "definition": "A medical procedure where doctors thread thin tubes through blood vessels into the heart and use heat or extreme cold to create tiny scars that block the faulty electrical signals causing an irregular heartbeat.",
+      "in_context": "In this article, catheter ablation is recommended for AFib patients who don't respond to medications, using radiofrequency energy or cryotherapy to disable the sources of abnormal electrical signals.",
+      "must_detect": true
+    },
+    {
+      "term": "radiofrequency energy",
+      "expansion": null,
+      "definition": "A type of heat energy generated by radio waves, used in medical procedures to precisely heat and destroy small areas of tissue. Similar to how a microwave heats food, but focused on a tiny, targeted spot.",
+      "in_context": "In this article, radiofrequency energy is one of the two methods used during catheter ablation to create the small scars that block abnormal electrical signals in the heart.",
+      "must_detect": true
+    },
+    {
+      "term": "cryotherapy",
+      "expansion": null,
+      "definition": "A medical treatment that uses extreme cold to freeze and destroy targeted tissue. In heart procedures, a freezing-cold balloon or probe is used to create precise scars.",
+      "in_context": "In this article, cryotherapy is the alternative to radiofrequency energy during catheter ablation — using extreme cold instead of heat to scar heart tissue and block faulty signals.",
+      "must_detect": true
+    },
+    {
+      "term": "CHA₂DS₂-VASc score",
+      "expansion": null,
+      "definition": "A point-based scoring system doctors use to estimate a patient's risk of having a stroke due to AFib. It adds up risk factors like age, sex, high blood pressure, and diabetes to produce a number that guides treatment decisions.",
+      "in_context": "In this article, the CHA₂DS₂-VASc score determines whether an AFib patient needs blood-thinning medication to prevent stroke.",
+      "must_detect": true
+    },
+    {
+      "term": "anticoagulant",
+      "expansion": null,
+      "definition": "A type of medication that reduces the blood's ability to form clots, commonly called a 'blood thinner.' It doesn't actually thin the blood but makes it take longer to clot, reducing the risk of dangerous clots forming.",
+      "in_context": "In this article, anticoagulant therapy is recommended for AFib patients with elevated stroke risk as determined by their CHA₂DS₂-VASc score.",
+      "must_detect": true
+    }
+  ]
+}

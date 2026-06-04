@@ -1,0 +1,89 @@
+{
+  "id": "science-03",
+  "source_url": "https://www.usgs.gov/programs/earthquake-hazards/science/plate-tectonics",
+  "domain": "science",
+  "description": "USGS article on plate tectonics, subduction zones, and seismic activity",
+
+  "skeleton": {
+    "title": "Plate Tectonics: How Earth's Crust Moves and Why Earthquakes Happen",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/science/plate-tectonics",
+    "headings": [
+      "Plate Tectonics",
+      "Earth's Layered Structure",
+      "Tectonic Plates and Their Boundaries",
+      "Divergent Boundaries",
+      "Convergent Boundaries and Subduction",
+      "Transform Boundaries",
+      "Mantle Convection: The Driving Force",
+      "Seismology and Earthquake Measurement",
+      "The Ring of Fire",
+      "Predicting Earthquakes"
+    ],
+    "intro_paragraphs": [
+      "Earth's outer shell is not a single solid piece. It is broken into about 15 major tectonic plates — rigid slabs of rock that float on the semi-fluid asthenosphere below. These plates are in constant slow motion, driven by heat from Earth's interior.",
+      "Where plates meet, they interact in three ways: they pull apart (divergent boundaries), collide head-on (convergent boundaries), or slide past each other (transform boundaries). Most earthquakes, volcanic eruptions, and mountain-building events occur at these plate boundaries.",
+      "Understanding plate tectonics — the unifying theory that explains the distribution of earthquakes, volcanoes, mountain ranges, and ocean basins — is fundamental to assessing seismic hazards and understanding Earth's geological history."
+    ],
+    "meta_description": "Learn how tectonic plates move, why earthquakes occur at plate boundaries, and how mantle convection drives the geological processes that shape Earth's surface."
+  },
+
+  "sample_chunk": "At convergent boundaries where an oceanic plate meets a continental plate, the denser oceanic plate is forced beneath the lighter continental plate in a process called subduction. As the subducting slab descends into the mantle, it encounters increasing temperature and pressure. Water trapped in the slab's hydrated minerals is released, lowering the melting point of the overlying mantle wedge and generating magma that rises to feed volcanic arcs like the Andes or the Cascades. The Wadati-Benioff zone — a planar zone of earthquakes that dips beneath the overriding plate — traces the path of the descending slab. These earthquakes occur at depths ranging from shallow (less than 70 km) to deep (up to 700 km). Megathrust earthquakes, the largest earthquakes on Earth, occur on the thrust fault interface between the subducting and overriding plates. The 2011 Tōhoku earthquake (M9.1) and the 2004 Indian Ocean earthquake (M9.1) were both megathrust events.",
+
+  "expected_classification": {
+    "domain": "geology / plate tectonics",
+    "audience_level": "intermediate",
+    "key_themes": ["plate tectonics", "subduction", "earthquakes", "volcanism"]
+  },
+
+  "expected_terms": [
+    {
+      "term": "subduction",
+      "expansion": null,
+      "definition": "The process where one tectonic plate slides beneath another and sinks into Earth's interior. It's like two conveyor belts meeting head-on, with the heavier one diving underneath — this process drives some of the planet's most powerful earthquakes and volcanoes.",
+      "in_context": "In this article, subduction is the key process at convergent boundaries — the oceanic plate diving under the continental plate triggers both deep earthquakes along its descent path and volcanic activity from released water.",
+      "must_detect": true
+    },
+    {
+      "term": "mantle wedge",
+      "expansion": null,
+      "definition": "The wedge-shaped region of Earth's interior that sits above a subducting plate — imagine the triangular space between the diving plate below and the surface plate above. This zone is where melting occurs to produce volcanic magma.",
+      "in_context": "In this article, the mantle wedge is where water released from the sinking plate lowers the melting temperature of rock, generating the magma that feeds volcanic arcs like the Andes.",
+      "must_detect": true
+    },
+    {
+      "term": "volcanic arcs",
+      "expansion": null,
+      "definition": "A chain of volcanoes that forms in a curved line parallel to a subduction zone. The curve follows the shape of the plate boundary, and the volcanoes are fed by magma generated as the subducting plate releases water into the hot mantle above it.",
+      "in_context": "In this article, volcanic arcs like the Andes and Cascades are the surface expression of subduction — chains of volcanoes powered by magma generated in the mantle wedge.",
+      "must_detect": true
+    },
+    {
+      "term": "Wadati-Benioff zone",
+      "expansion": null,
+      "definition": "A sloping band of earthquake activity that maps out the path of a tectonic plate as it sinks into Earth's interior. By plotting where these earthquakes occur, scientists can trace the angle and depth of the descending plate.",
+      "in_context": "In this article, the Wadati-Benioff zone is the earthquake pattern that traces the subducting slab's path from shallow depths near the trench down to 700 km depth.",
+      "must_detect": true
+    },
+    {
+      "term": "megathrust earthquakes",
+      "expansion": null,
+      "definition": "The most powerful type of earthquake on Earth, occurring where one tectonic plate is being forced under another. They happen when enormous stress built up along the boundary between the two plates is suddenly released.",
+      "in_context": "In this article, megathrust earthquakes are the most catastrophic result of subduction — the 2011 Tōhoku and 2004 Indian Ocean events are cited as examples of magnitude 9+ earthquakes on the plate interface.",
+      "must_detect": true
+    },
+    {
+      "term": "thrust fault",
+      "expansion": null,
+      "definition": "A type of geological fault where one block of rock is pushed up and over another at a shallow angle. In subduction zones, the thrust fault is the contact surface between the two plates where stress builds up and is released as earthquakes.",
+      "in_context": "In this article, the thrust fault interface between the subducting and overriding plates is where megathrust earthquakes originate — the locked boundary that periodically ruptures in massive earthquake events.",
+      "must_detect": true
+    },
+    {
+      "term": "hydrated minerals",
+      "expansion": null,
+      "definition": "Minerals that contain water molecules locked into their crystal structure. When these minerals are heated deep underground, they release that trapped water — a process that triggers melting in subduction zones.",
+      "in_context": "In this article, hydrated minerals in the subducting oceanic plate are the source of water that, when released by increasing temperature and pressure, lowers the melting point of the mantle wedge to generate magma.",
+      "must_detect": true
+    }
+  ]
+}

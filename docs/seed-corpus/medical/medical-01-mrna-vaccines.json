@@ -1,0 +1,95 @@
+{
+  "id": "medical-01",
+  "source_url": "https://www.nature.com/articles/s41586-021-03275-y",
+  "domain": "medical",
+  "description": "Nature article on mRNA vaccine mechanisms and immune response pathways",
+
+  "skeleton": {
+    "title": "mRNA Vaccines: Mechanisms and Immune Response Pathways",
+    "url": "https://www.nature.com/articles/s41586-021-03275-y",
+    "headings": [
+      "mRNA Vaccines: Mechanisms and Immune Response Pathways",
+      "Introduction",
+      "Lipid Nanoparticle Delivery",
+      "Antigen Presentation via MHC Class I and II",
+      "T Cell Activation and Memory Formation",
+      "Humoral Response and Neutralizing Antibodies",
+      "Adjuvant Effects of Modified Nucleosides",
+      "Safety and Reactogenicity",
+      "Conclusions"
+    ],
+    "intro_paragraphs": [
+      "Messenger RNA (mRNA) vaccines represent a paradigm shift in vaccinology, enabling rapid antigen design and manufacturing without the need for cell culture or live pathogen handling. The COVID-19 pandemic accelerated their clinical deployment, but the underlying platform has implications far beyond SARS-CoV-2.",
+      "The central mechanism is elegantly simple: synthetic mRNA encoding the target antigen is encapsulated in lipid nanoparticles (LNPs), delivered intramuscularly, and taken up by host cells, which then translate the mRNA into protein. The expressed protein is processed and presented on the cell surface via MHC molecules, triggering both humoral and cellular immune responses.",
+      "This review examines the molecular mechanisms underlying mRNA vaccine efficacy, from LNP formulation and cellular uptake to dendritic cell activation and germinal center formation."
+    ],
+    "meta_description": "Comprehensive review of mRNA vaccine mechanisms, lipid nanoparticle delivery, antigen presentation, and adaptive immune response pathways."
+  },
+
+  "sample_chunk": "Following intramuscular injection, lipid nanoparticles are taken up by antigen-presenting cells, primarily dendritic cells, at the injection site and in draining lymph nodes. The LNP endosomal escape mechanism — facilitated by ionizable lipids that become positively charged at low pH — releases the mRNA cargo into the cytoplasm. Ribosomes then translate the mRNA into the encoded spike protein, which undergoes post-translational modification in the endoplasmic reticulum. Proteasomal degradation generates peptide fragments that are loaded onto MHC class I molecules for presentation to CD8+ cytotoxic T cells, while secreted and endocytosed protein is processed via the MHC class II pathway for CD4+ T helper cell activation.",
+
+  "expected_classification": {
+    "domain": "immunology / vaccine science",
+    "audience_level": "advanced",
+    "key_themes": ["mRNA vaccines", "immune response", "antigen presentation", "lipid nanoparticles"]
+  },
+
+  "expected_terms": [
+    {
+      "term": "lipid nanoparticles",
+      "expansion": null,
+      "definition": "Tiny fat-based capsules (about 1/1000th the width of a human hair) used to deliver mRNA into cells. They protect the fragile mRNA from being destroyed by the body and help it get inside cells, similar to how a protective envelope delivers a letter.",
+      "in_context": "In this article, lipid nanoparticles are the delivery vehicle that carries the vaccine's mRNA into immune cells at the injection site, where the mRNA can be read and used to build the target protein.",
+      "must_detect": true
+    },
+    {
+      "term": "dendritic cells",
+      "expansion": null,
+      "definition": "Immune cells that act as the body's sentinels — they capture foreign substances, break them down, and display fragments on their surface to alert other immune cells about what to attack. They're the bridge between detecting a threat and mounting a targeted immune response.",
+      "in_context": "In this article, dendritic cells are the primary immune cells that take up the lipid nanoparticles at the injection site and present the spike protein fragments to T cells to activate the immune response.",
+      "must_detect": true
+    },
+    {
+      "term": "endosomal escape",
+      "expansion": null,
+      "definition": "The process by which contents trapped inside a cell's internal compartments (endosomes) break free into the main body of the cell. Without this step, delivered cargo like mRNA would be destroyed inside those compartments instead of being used.",
+      "in_context": "In this article, endosomal escape is the critical step where the mRNA breaks out of the cell's intake compartments so it can reach the ribosomes and be translated into spike protein.",
+      "must_detect": true
+    },
+    {
+      "term": "MHC class I",
+      "expansion": "Major Histocompatibility Complex class I",
+      "definition": "Molecules on the surface of almost every cell in the body that display fragments of proteins made inside the cell — like a shop window showing what's being produced inside. Immune cells check these displays to detect cells making foreign proteins (like virus proteins).",
+      "in_context": "In this article, MHC class I molecules present fragments of the spike protein on the cell surface, which triggers CD8+ T cells to recognize and attack cells producing the vaccine protein.",
+      "must_detect": true
+    },
+    {
+      "term": "CD8+ cytotoxic T cells",
+      "expansion": null,
+      "definition": "Immune cells that directly kill other cells found to be infected or producing foreign proteins. They inspect the protein fragments displayed on cell surfaces and destroy any cell showing something that shouldn't be there.",
+      "in_context": "In this article, CD8+ cytotoxic T cells are activated when they recognize spike protein fragments displayed on MHC class I molecules, forming part of the cellular immune response to the vaccine.",
+      "must_detect": true
+    },
+    {
+      "term": "CD4+ T helper cells",
+      "expansion": null,
+      "definition": "Immune cells that coordinate the body's immune response by sending chemical signals to other immune cells, telling them what to attack and how aggressively. They don't kill directly but act as the commanders of the immune system.",
+      "in_context": "In this article, CD4+ T helper cells are activated via the MHC class II pathway and help coordinate both the antibody response and the killer T cell response to the vaccine.",
+      "must_detect": true
+    },
+    {
+      "term": "proteasomal degradation",
+      "expansion": null,
+      "definition": "The process by which a cell's recycling machinery (proteasomes) chops proteins into small fragments. This is how cells break down old or foreign proteins into pieces small enough to be displayed on the cell surface for immune surveillance.",
+      "in_context": "In this article, proteasomal degradation is how the spike protein gets broken into peptide fragments that are then loaded onto MHC class I molecules for T cell recognition.",
+      "must_detect": true
+    },
+    {
+      "term": "endoplasmic reticulum",
+      "expansion": null,
+      "definition": "A network of folded membranes inside cells where newly made proteins are folded into their correct shape and chemically modified before being sent to their destination — like a factory's finishing and quality-control department.",
+      "in_context": "In this article, the endoplasmic reticulum is where the freshly translated spike protein undergoes modifications needed for it to fold correctly and function as an antigen.",
+      "must_detect": true
+    }
+  ]
+}

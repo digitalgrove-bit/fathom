@@ -1,0 +1,95 @@
+{
+  "id": "tech-01",
+  "source_url": "https://blog.cloudflare.com/optimizing-grpc-latency-with-ebpf",
+  "domain": "tech",
+  "description": "Technical blog post about optimizing gRPC latency using eBPF and XDP in the Linux kernel",
+
+  "skeleton": {
+    "title": "Optimizing gRPC Latency with eBPF",
+    "url": "https://blog.cloudflare.com/optimizing-grpc-latency-with-ebpf",
+    "headings": [
+      "Optimizing gRPC Latency with eBPF",
+      "Background",
+      "The Problem: Kernel Overhead in gRPC",
+      "eBPF Primer",
+      "XDP Architecture",
+      "Implementing the XDP Hook",
+      "BPF Maps for Connection Tracking",
+      "Results: 40% p99 Latency Reduction",
+      "Conclusion"
+    ],
+    "intro_paragraphs": [
+      "At Cloudflare, we run millions of gRPC connections between our edge services. As our traffic scaled, we noticed that p99 latency was dominated not by application logic, but by kernel overhead in the TCP/IP stack.",
+      "The kernel bypasses the traditional TCP/IP stack using XDP hooks at the NIC driver level. Combined with BPF maps for connection tracking, this eliminates the overhead of sk_buff allocation and delivers a 40% reduction in tail latency.",
+      "In this post, we'll walk through how we used eBPF and XDP to short-circuit the kernel's networking path for gRPC traffic, the challenges we encountered, and the performance gains we achieved."
+    ],
+    "meta_description": "How Cloudflare reduced gRPC p99 latency by 40% using eBPF and XDP to bypass the kernel's TCP/IP stack."
+  },
+
+  "sample_chunk": "The kernel bypasses the traditional TCP/IP stack using XDP hooks at the NIC driver level. Combined with BPF maps for connection tracking, this eliminates the overhead of sk_buff allocation. When a packet arrives at the network interface, our XDP program inspects the packet headers before the kernel creates a socket buffer. If the packet matches a tracked gRPC connection in our BPF map, we fast-path it directly to userspace via AF_XDP, skipping the entire netfilter and iptables chain. This approach required careful attention to memory management — XDP programs operate in a constrained environment where you cannot allocate memory dynamically or call arbitrary kernel functions.",
+
+  "expected_classification": {
+    "domain": "Linux kernel networking / eBPF",
+    "audience_level": "intermediate-advanced",
+    "key_themes": ["kernel bypass", "packet processing", "latency optimization"]
+  },
+
+  "expected_terms": [
+    {
+      "term": "XDP",
+      "expansion": "eXpress Data Path",
+      "definition": "A Linux kernel framework that lets programs process network packets at the earliest possible point — right when they arrive at the network card, before the operating system does its normal processing.",
+      "in_context": "In this article, XDP is used to intercept packets at the network card driver and skip the kernel's normal processing, sending gRPC traffic directly to the application for faster handling.",
+      "must_detect": true
+    },
+    {
+      "term": "BPF maps",
+      "expansion": null,
+      "definition": "Shared data storage areas used by BPF programs to keep track of information between processing events — like a lookup table that the program can read and update while it runs.",
+      "in_context": "In this article, BPF maps store the list of active gRPC connections so the XDP program can quickly check if an incoming packet belongs to a tracked connection.",
+      "must_detect": true
+    },
+    {
+      "term": "sk_buff",
+      "expansion": "socket buffer",
+      "definition": "A data structure the Linux kernel creates for every network packet it processes. It contains the packet data plus metadata the kernel needs to route and handle the packet. Creating these is expensive at high traffic volumes.",
+      "in_context": "In this article, sk_buff allocation is identified as a major source of overhead — the XDP approach skips creating these structures entirely for gRPC packets.",
+      "must_detect": true
+    },
+    {
+      "term": "AF_XDP",
+      "expansion": null,
+      "definition": "A special type of network socket in Linux that lets programs receive network packets that were processed by an XDP program, bypassing the kernel's normal networking layers for much faster delivery.",
+      "in_context": "In this article, AF_XDP is the mechanism used to send fast-pathed gRPC packets directly to the application after XDP has identified them.",
+      "must_detect": true
+    },
+    {
+      "term": "netfilter",
+      "expansion": null,
+      "definition": "The Linux kernel's built-in framework for filtering, modifying, and routing network packets. It's the engine behind firewalls and network address translation on Linux systems.",
+      "in_context": "In this article, netfilter is part of the kernel networking path that gets skipped entirely when packets are fast-pathed via XDP.",
+      "must_detect": true
+    },
+    {
+      "term": "iptables",
+      "expansion": null,
+      "definition": "A command-line tool and framework for configuring the Linux kernel's packet filtering rules — essentially the firewall rule system on Linux servers.",
+      "in_context": "In this article, iptables is mentioned as part of the processing chain that contributes to latency and is bypassed by the XDP approach.",
+      "must_detect": true
+    },
+    {
+      "term": "p99 latency",
+      "expansion": null,
+      "definition": "The response time at the 99th percentile — meaning 99% of requests complete faster than this value. It measures the worst-case experience for almost all users, excluding only extreme outliers.",
+      "in_context": "In this article, p99 latency is the key metric being optimized — the goal is to reduce the slowest typical response times for gRPC connections.",
+      "must_detect": true
+    },
+    {
+      "term": "userspace",
+      "expansion": null,
+      "definition": "The part of a computer's operating system where normal applications run, as opposed to the kernel (the core of the OS that manages hardware). Programs in userspace have limited direct access to hardware.",
+      "in_context": "In this article, the goal is to move gRPC packet handling from the kernel into userspace as quickly as possible to reduce latency.",
+      "must_detect": true
+    }
+  ]
+}

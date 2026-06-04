@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- C3: Rust F on dark bg, with blue depth waves beneath — warm letter, cool depth -->
+  <defs>
+    <linearGradient id="bgC3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b2838"/>
+      <stop offset="100%" stop-color="#0d1b2a"/>
+    </linearGradient>
+    <linearGradient id="fGradC3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d9a07f"/>
+      <stop offset="100%" stop-color="#c4855e"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bgC3)"/>
+  <text x="38" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold" fill="url(#fGradC3)">F</text>
+  <!-- Blue depth waves — cool contrast beneath warm letter -->
+  <path d="M 28 98 Q 46 93 64 98 Q 82 103 100 98" stroke="#4fc3f7" stroke-width="2" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <path d="M 30 108 Q 48 103 64 108 Q 80 113 98 108" stroke="#4fc3f7" stroke-width="1.5" fill="none" opacity="0.3" stroke-linecap="round"/>
+</svg>

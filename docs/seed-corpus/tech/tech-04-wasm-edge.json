@@ -1,0 +1,95 @@
+{
+  "id": "tech-04",
+  "source_url": "https://www.fermyon.com/blog/webassembly-at-the-edge",
+  "domain": "tech",
+  "description": "Blog post about running WebAssembly modules at CDN edge locations for serverless compute",
+
+  "skeleton": {
+    "title": "WebAssembly at the Edge: Serverless Compute Without Cold Starts",
+    "url": "https://www.fermyon.com/blog/webassembly-at-the-edge",
+    "headings": [
+      "WebAssembly at the Edge: Serverless Compute Without Cold Starts",
+      "The Cold Start Problem",
+      "Why WebAssembly?",
+      "Wasm Modules vs Containers",
+      "The WASI Interface",
+      "Spin: A Wasm Microservices Framework",
+      "Component Model and Composability",
+      "Performance Benchmarks",
+      "Production Considerations"
+    ],
+    "intro_paragraphs": [
+      "Serverless functions at the edge have a cold start problem. Container-based runtimes like AWS Lambda take 100-500ms to initialize, which defeats the purpose of running code close to users for low latency.",
+      "WebAssembly (Wasm) changes this equation. A Wasm module can start in under 1ms because it's pre-compiled to a compact binary format that requires no interpreter startup, no JIT compilation, and no OS-level process initialization.",
+      "In this post, we explore how Wasm modules running at CDN edge nodes deliver near-instant startup times, strong sandboxing guarantees, and polyglot language support — all in a binary that's typically 1-5MB."
+    ],
+    "meta_description": "How WebAssembly eliminates cold starts for serverless edge computing with sub-millisecond startup times and strong isolation."
+  },
+
+  "sample_chunk": "Unlike containers, which bundle an entire OS userspace and require kernel-level isolation via cgroups and namespaces, Wasm modules run inside a lightweight runtime that enforces a capability-based security model. The module cannot access the filesystem, network, or environment variables unless explicitly granted those capabilities through WASI — the WebAssembly System Interface. WASI provides a standardized set of POSIX-like APIs that Wasm modules can call, but each capability must be explicitly passed in at instantiation time. This means a Wasm module is sandboxed by default and gains permissions additively, which is the inverse of containers where everything is allowed unless explicitly restricted with seccomp profiles or AppArmor policies.",
+
+  "expected_classification": {
+    "domain": "cloud computing / WebAssembly edge compute",
+    "audience_level": "intermediate-advanced",
+    "key_themes": ["WebAssembly", "edge computing", "serverless", "cold starts"]
+  },
+
+  "expected_terms": [
+    {
+      "term": "Wasm",
+      "expansion": "WebAssembly",
+      "definition": "A compact program format that runs in a protected sandbox at near-native speed. Originally designed for web browsers, it's now used on servers too. Programs written in many languages can be compiled to this format.",
+      "in_context": "In this article, Wasm modules are used as a lightweight alternative to containers for running serverless code at edge locations, with sub-millisecond startup times.",
+      "must_detect": true
+    },
+    {
+      "term": "cgroups",
+      "expansion": "control groups",
+      "definition": "A Linux feature that limits how much CPU, memory, and other system resources a group of programs can use — like putting programs on a resource budget so they can't consume more than their fair share.",
+      "in_context": "In this article, cgroups are mentioned as part of the container isolation mechanism that makes containers heavier-weight compared to Wasm's built-in sandboxing.",
+      "must_detect": true
+    },
+    {
+      "term": "namespaces",
+      "expansion": null,
+      "definition": "A Linux feature that gives a program its own isolated view of the system — it can only see its own files, network connections, and processes, as if it were the only thing running on the computer.",
+      "in_context": "In this article, namespaces are part of the kernel-level isolation that containers require, adding startup overhead compared to Wasm's simpler sandboxing approach.",
+      "must_detect": true
+    },
+    {
+      "term": "WASI",
+      "expansion": "WebAssembly System Interface",
+      "definition": "A standard set of building blocks that lets WebAssembly programs do things like read files, make network calls, and access environment settings — capabilities that the basic WebAssembly format doesn't include on its own.",
+      "in_context": "In this article, WASI is the interface that grants Wasm modules controlled access to system resources, with each permission explicitly granted rather than available by default.",
+      "must_detect": true
+    },
+    {
+      "term": "capability-based security model",
+      "expansion": null,
+      "definition": "A security approach where programs start with zero permissions and must be explicitly given each ability (like file access or network access) they need — the opposite of traditional systems where programs can do everything unless blocked.",
+      "in_context": "In this article, the capability-based model is what makes Wasm modules secure by default — they can't touch the filesystem or network unless those capabilities are explicitly passed in through WASI.",
+      "must_detect": true
+    },
+    {
+      "term": "seccomp",
+      "expansion": "secure computing mode",
+      "definition": "A Linux security feature that restricts which low-level operating system functions a program is allowed to call — like giving a program a limited menu of allowed actions instead of full access to the system.",
+      "in_context": "In this article, seccomp is mentioned as one of the container security tools that's needed to restrict containers, whereas Wasm is restricted by default.",
+      "must_detect": true
+    },
+    {
+      "term": "AppArmor",
+      "expansion": null,
+      "definition": "A Linux security system that confines programs to a limited set of resources based on pre-defined profiles — specifying which files a program can read, which network ports it can use, and so on.",
+      "in_context": "In this article, AppArmor is cited alongside seccomp as additional security tooling containers need, highlighting the complexity advantage of Wasm's built-in sandboxing.",
+      "must_detect": true
+    },
+    {
+      "term": "POSIX",
+      "expansion": "Portable Operating System Interface",
+      "definition": "A set of standards defining how programs interact with an operating system — things like reading files, creating processes, and handling signals. Most Unix and Linux systems follow these standards.",
+      "in_context": "In this article, WASI provides POSIX-like APIs to Wasm modules, giving them familiar ways to interact with the system while maintaining the sandbox.",
+      "must_detect": true
+    }
+  ]
+}

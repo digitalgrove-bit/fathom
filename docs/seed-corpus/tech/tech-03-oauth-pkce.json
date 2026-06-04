@@ -1,0 +1,81 @@
+{
+  "id": "tech-03",
+  "source_url": "https://auth0.com/docs/get-started/authentication-and-authorization-flow/authorization-code-flow-with-pkce",
+  "domain": "tech",
+  "description": "Auth0 documentation explaining OAuth 2.0 authorization code flow with PKCE for SPAs",
+
+  "skeleton": {
+    "title": "Authorization Code Flow with PKCE",
+    "url": "https://auth0.com/docs/get-started/authentication-and-authorization-flow/authorization-code-flow-with-pkce",
+    "headings": [
+      "Authorization Code Flow with PKCE",
+      "How It Works",
+      "Prerequisites",
+      "Generate a Code Verifier and Challenge",
+      "Authorize the User",
+      "Exchange the Authorization Code",
+      "Receive Tokens",
+      "Call Your API",
+      "Refresh Tokens"
+    ],
+    "intro_paragraphs": [
+      "The Authorization Code Flow with Proof Key for Code Exchange (PKCE) is the recommended OAuth 2.0 flow for single-page applications (SPAs) and native mobile apps. It extends the standard authorization code flow with an additional security layer that prevents authorization code interception attacks.",
+      "Unlike the implicit flow, which returns tokens directly in the URL fragment, PKCE uses a dynamically generated cryptographic challenge to ensure that only the client that initiated the flow can exchange the authorization code for tokens.",
+      "This guide walks through implementing PKCE step by step, from generating the code verifier to exchanging the authorization code for access and refresh tokens."
+    ],
+    "meta_description": "Learn how to implement OAuth 2.0 Authorization Code Flow with PKCE for secure authentication in SPAs and native apps."
+  },
+
+  "sample_chunk": "Before initiating the authorization request, the client generates a cryptographically random string called the code verifier (43-128 characters, using unreserved URI characters). From this, it derives a code challenge by computing the SHA-256 hash and base64url-encoding the result. The client sends the code challenge in the authorization request to the /authorize endpoint. When the authorization server returns the authorization code, the client sends the original code verifier to the /token endpoint. The server hashes the verifier and compares it to the stored challenge — if they match, the token is issued. This prevents an attacker who intercepts the authorization code from exchanging it, because they don't have the original code verifier.",
+
+  "expected_classification": {
+    "domain": "web security / OAuth authentication",
+    "audience_level": "intermediate",
+    "key_themes": ["OAuth 2.0", "PKCE", "authentication flow", "token security"]
+  },
+
+  "expected_terms": [
+    {
+      "term": "PKCE",
+      "expansion": "Proof Key for Code Exchange",
+      "definition": "An extra security step added to the login process for apps that can't keep a secret (like browser apps). It uses a one-time puzzle — the app creates a random answer, sends a scrambled version when starting login, then proves it knows the original answer when finishing login.",
+      "in_context": "In this article, PKCE is the security mechanism being implemented to protect the authorization code exchange from interception attacks in single-page applications.",
+      "must_detect": true
+    },
+    {
+      "term": "code verifier",
+      "expansion": null,
+      "definition": "A long random string that the app generates and keeps secret. It's used as the 'answer' in PKCE's security puzzle — the app proves its identity by revealing this string later in the login process.",
+      "in_context": "In this article, the code verifier is the random string generated first, kept by the client, and sent to the token endpoint to prove the same app that started the login flow is the one completing it.",
+      "must_detect": true
+    },
+    {
+      "term": "code challenge",
+      "expansion": null,
+      "definition": "A scrambled version of the code verifier, created by running it through a one-way mathematical function. It's sent at the start of login so the server can later verify the original code verifier without having seen it before.",
+      "in_context": "In this article, the code challenge is derived from the code verifier using SHA-256 hashing and sent with the initial authorization request.",
+      "must_detect": true
+    },
+    {
+      "term": "SHA-256",
+      "expansion": "Secure Hash Algorithm 256-bit",
+      "definition": "A mathematical function that takes any input and produces a fixed-size 'fingerprint' (a 256-bit number). The same input always produces the same fingerprint, but you can't reverse-engineer the input from the fingerprint.",
+      "in_context": "In this article, SHA-256 is the hash function used to create the code challenge from the code verifier — the server later re-hashes the verifier to confirm it matches.",
+      "must_detect": true
+    },
+    {
+      "term": "base64url",
+      "expansion": null,
+      "definition": "A way of encoding binary data (like hash outputs) into text characters that are safe to include in web addresses. It uses letters, numbers, and a few symbols to represent raw data as readable text.",
+      "in_context": "In this article, base64url encoding converts the SHA-256 hash output into a text string that can be safely sent as a URL parameter in the authorization request.",
+      "must_detect": true
+    },
+    {
+      "term": "authorization code",
+      "expansion": null,
+      "definition": "A short-lived, one-time code that the login server sends back to your app after the user successfully logs in. The app then exchanges this code for the actual access credentials — it's like a claim ticket, not the credentials themselves.",
+      "in_context": "In this article, the authorization code is what gets returned after the user authorizes, and PKCE ensures that only the original app (with the code verifier) can exchange it for tokens.",
+      "must_detect": true
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "finance-01",
+  "source_url": "https://www.investopedia.com/terms/g/greeks.asp",
+  "domain": "finance",
+  "description": "Investopedia article on options Greeks — delta, gamma, theta, vega, and their use in risk management",
+
+  "skeleton": {
+    "title": "Options Greeks: Delta, Gamma, Theta, Vega Explained",
+    "url": "https://www.investopedia.com/terms/g/greeks.asp",
+    "headings": [
+      "Options Greeks Explained",
+      "What Are the Greeks?",
+      "Delta",
+      "Gamma",
+      "Theta (Time Decay)",
+      "Vega",
+      "Rho",
+      "Using Greeks for Hedging",
+      "Delta-Neutral Strategies",
+      "Limitations of the Greeks"
+    ],
+    "intro_paragraphs": [
+      "The 'Greeks' are a set of risk measures used in options trading that quantify how sensitive an option's price is to various factors — the underlying stock price, time until expiration, volatility, and interest rates. Each Greek isolates one dimension of risk.",
+      "Professional options traders rarely look at an option's price in isolation. Instead, they manage a portfolio's aggregate Greek exposures, hedging away unwanted risks while maintaining desired exposures. Understanding the Greeks is essential for any serious options strategy.",
+      "This article breaks down each Greek, explains what it measures, how it changes across different market conditions, and how traders use them to construct and manage positions."
+    ],
+    "meta_description": "Learn about options Greeks — delta, gamma, theta, vega, and rho — and how traders use them to measure and manage risk in options portfolios."
+  },
+
+  "sample_chunk": "Delta measures the rate of change in an option's price for a $1 move in the underlying asset. A call option with a delta of 0.60 will gain approximately $0.60 in value if the stock rises by $1. Delta also approximates the probability that the option will expire in-the-money. Gamma is the rate of change of delta itself — it measures how much delta will shift as the underlying moves. Options near the strike price (at-the-money) have the highest gamma, meaning their delta changes most rapidly with price movement. This creates gamma risk for short options positions: as the stock approaches the strike, delta accelerates, making the position increasingly difficult to hedge. Theta quantifies time decay — the amount an option's value erodes each day, all else being equal. Out-of-the-money options lose value to theta gradually, while at-the-money options experience accelerating decay as expiration approaches. Vega measures sensitivity to implied volatility; a vega of 0.15 means the option gains $0.15 for each one-percentage-point increase in implied volatility.",
+
+  "expected_classification": {
+    "domain": "derivatives trading / options",
+    "audience_level": "intermediate-advanced",
+    "key_themes": ["options Greeks", "risk management", "derivatives pricing"]
+  },
+
+  "expected_terms": [
+    {
+      "term": "delta",
+      "expansion": null,
+      "definition": "A number (between 0 and 1 for calls) that shows how much an option's price will change when the underlying stock moves by $1. A delta of 0.60 means the option gains about 60 cents for each $1 the stock goes up.",
+      "in_context": "In this article, delta is the first and most fundamental Greek, measuring both price sensitivity to the stock and the approximate probability of the option finishing profitable.",
+      "must_detect": true
+    },
+    {
+      "term": "gamma",
+      "expansion": null,
+      "definition": "A measure of how quickly delta changes as the stock price moves. High gamma means the option's sensitivity to stock price changes is itself changing rapidly — making the position harder to manage and hedge.",
+      "in_context": "In this article, gamma is presented as the key risk for short options positions — near the strike price, delta accelerates so fast that hedging becomes difficult.",
+      "must_detect": true
+    },
+    {
+      "term": "theta",
+      "expansion": null,
+      "definition": "The amount of value an option loses each day just from the passage of time, even if nothing else changes. Options are like depreciating assets — they become less valuable as their expiration date gets closer.",
+      "in_context": "In this article, theta quantifies time decay, with at-the-money options experiencing the fastest value erosion as expiration approaches.",
+      "must_detect": true
+    },
+    {
+      "term": "vega",
+      "expansion": null,
+      "definition": "A measure of how much an option's price changes when the market's expectation of future price swings (implied volatility) changes. Higher vega means the option is more sensitive to changes in volatility expectations.",
+      "in_context": "In this article, vega shows how option prices respond to changes in implied volatility — a vega of 0.15 means each percentage-point increase in expected volatility adds $0.15 to the option's value.",
+      "must_detect": true
+    },
+    {
+      "term": "implied volatility",
+      "expansion": null,
+      "definition": "The market's forecast of how much a stock's price is likely to swing in the future, expressed as a percentage. It's 'implied' because it's derived from option prices rather than measured directly — when options are expensive, implied volatility is high.",
+      "in_context": "In this article, implied volatility is the factor that vega measures sensitivity to — changes in the market's volatility expectations directly affect option prices.",
+      "must_detect": true
+    },
+    {
+      "term": "in-the-money",
+      "expansion": null,
+      "definition": "An option that has value if exercised right now. For a call option, this means the stock price is above the option's strike price. For a put, it means the stock is below the strike price.",
+      "in_context": "In this article, delta approximates the probability that an option will expire in-the-money — a delta of 0.60 suggests roughly a 60% chance of being profitable at expiration.",
+      "must_detect": true
+    },
+    {
+      "term": "at-the-money",
+      "expansion": null,
+      "definition": "An option whose strike price is equal to (or very close to) the current stock price. These options are at the break-even point — not yet profitable, but not worthless either.",
+      "in_context": "In this article, at-the-money options have the highest gamma (fastest-changing delta) and experience the most accelerating time decay as expiration approaches.",
+      "must_detect": true
+    },
+    {
+      "term": "strike price",
+      "expansion": null,
+      "definition": "The fixed price at which an option gives you the right to buy (call) or sell (put) the underlying stock. It's the target price that determines whether the option is profitable at expiration.",
+      "in_context": "In this article, the strike price is the reference point for delta behavior — options near the strike price (at-the-money) have the highest gamma and fastest-changing sensitivity.",
+      "must_detect": true
+    }
+  ]
+}

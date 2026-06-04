@@ -1,0 +1,82 @@
+{
+  "id": "finance-02",
+  "source_url": "https://www.bloomberg.com/news/articles/yield-curve-inversion-recession",
+  "domain": "finance",
+  "description": "Bloomberg article on yield curve inversions as recession indicators",
+
+  "skeleton": {
+    "title": "Yield Curve Inversion: Why It Signals Recession and What Happens Next",
+    "url": "https://www.bloomberg.com/news/articles/yield-curve-inversion-recession",
+    "headings": [
+      "Yield Curve Inversion: The Recession Signal",
+      "What Is the Yield Curve?",
+      "Normal vs. Inverted Curves",
+      "The 2s10s Spread",
+      "Why Inversion Predicts Recessions",
+      "Term Premium and Forward Rates",
+      "Federal Reserve Policy and the Curve",
+      "False Signals and Limitations",
+      "Current Market Conditions",
+      "What Investors Should Do"
+    ],
+    "intro_paragraphs": [
+      "Every U.S. recession since 1955 has been preceded by a yield curve inversion — when short-term Treasury yields exceed long-term yields. It's one of the most reliable leading indicators in finance, with only one false signal in nearly seven decades.",
+      "The yield curve plots the interest rates on U.S. Treasury bonds across different maturities, from 1-month bills to 30-year bonds. Normally, longer-term bonds pay higher interest rates to compensate investors for the added risk of locking up money for longer periods. When this relationship inverts, it signals that markets expect economic trouble ahead.",
+      "This article examines the mechanics behind yield curve inversions, why they predict recessions, what the current curve shape tells us, and the debate over whether 'this time is different.'"
+    ],
+    "meta_description": "Understanding yield curve inversions: why short-term rates exceeding long-term rates has predicted every U.S. recession since 1955."
+  },
+
+  "sample_chunk": "The most closely watched spread is the 2s10s — the difference between the 10-year Treasury yield and the 2-year Treasury yield. When this goes negative, the curve is inverted. But why does inversion predict recessions? The mechanism operates through bank lending. Banks borrow short-term (via deposits and overnight funding in the federal funds market) and lend long-term (via mortgages and business loans). Their profit margin — the net interest margin — depends on the spread between their borrowing and lending rates. When the curve inverts, this margin compresses or turns negative, reducing banks' incentive to lend. Tighter credit conditions slow business investment and consumer spending, eventually pushing the economy into contraction. The term premium — the extra yield investors demand for holding longer-duration bonds instead of rolling over short-term bills — has also declined significantly due to quantitative easing, complicating the curve's signal.",
+
+  "expected_classification": {
+    "domain": "fixed income / macroeconomics",
+    "audience_level": "intermediate",
+    "key_themes": ["yield curve", "recession indicators", "monetary policy", "Treasury bonds"]
+  },
+
+  "expected_terms": [
+    {
+      "term": "yield curve",
+      "expansion": null,
+      "definition": "A graph showing the interest rates paid by government bonds of different time lengths (from 1 month to 30 years). Normally it slopes upward — longer loans pay higher rates — because locking up money for longer is riskier.",
+      "in_context": "In this article, the yield curve is the central indicator being analyzed — its shape (normal vs. inverted) has historically predicted recessions with remarkable accuracy.",
+      "must_detect": true
+    },
+    {
+      "term": "2s10s",
+      "expansion": null,
+      "definition": "The difference between the interest rate on a 10-year Treasury bond and a 2-year Treasury bond. When this number goes negative (the 2-year pays more than the 10-year), the yield curve is 'inverted' — historically a recession warning sign.",
+      "in_context": "In this article, the 2s10s spread is identified as the most closely watched measure of yield curve inversion.",
+      "must_detect": true
+    },
+    {
+      "term": "federal funds market",
+      "expansion": null,
+      "definition": "The market where banks lend money to each other overnight to meet their reserve requirements. The interest rate in this market (the federal funds rate) is the key rate controlled by the Federal Reserve and influences all other interest rates.",
+      "in_context": "In this article, the federal funds market represents the short-term borrowing side of bank financing — when the yield curve inverts, the cost of this short-term borrowing exceeds what banks earn from long-term lending.",
+      "must_detect": true
+    },
+    {
+      "term": "net interest margin",
+      "expansion": null,
+      "definition": "The difference between what a bank earns from loans and investments versus what it pays to depositors and other funding sources. It's the bank's basic profit margin on its lending business.",
+      "in_context": "In this article, the compression of net interest margin during yield curve inversion is the mechanism that reduces banks' willingness to lend, which then slows the broader economy.",
+      "must_detect": true
+    },
+    {
+      "term": "term premium",
+      "expansion": null,
+      "definition": "The extra interest investors demand for holding a long-term bond instead of repeatedly buying short-term bonds. It compensates for the uncertainty of locking in a rate for years when future conditions are unpredictable.",
+      "in_context": "In this article, the decline of the term premium due to quantitative easing is cited as a factor that may weaken the yield curve's reliability as a recession predictor.",
+      "must_detect": true
+    },
+    {
+      "term": "quantitative easing",
+      "expansion": null,
+      "definition": "A monetary policy tool where a central bank buys large amounts of government bonds and other financial assets to inject money into the economy. By buying long-term bonds, the central bank pushes their yields down.",
+      "in_context": "In this article, quantitative easing has compressed the term premium by flooding the market with demand for long-term bonds, potentially distorting the yield curve's recession-predicting ability.",
+      "must_detect": true
+    }
+  ]
+}

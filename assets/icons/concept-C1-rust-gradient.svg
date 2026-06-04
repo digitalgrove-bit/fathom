@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- C1: F with blue-to-rust gradient — the letter transitions from ocean blue at top to warm rust at bottom -->
+  <defs>
+    <linearGradient id="bgC1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b2838"/>
+      <stop offset="100%" stop-color="#0d1b2a"/>
+    </linearGradient>
+    <linearGradient id="fGradC1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4fc3f7"/>
+      <stop offset="60%" stop-color="#c4855e"/>
+      <stop offset="100%" stop-color="#d9a07f"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bgC1)"/>
+  <text x="38" y="90" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold" fill="url(#fGradC1)">F</text>
+  <!-- Rust wave lines underneath -->
+  <path d="M 30 100 Q 45 96 60 100 Q 75 104 90 100" stroke="#d9a07f" stroke-width="1.5" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <path d="M 32 108 Q 47 104 62 108 Q 77 112 92 108" stroke="#d9a07f" stroke-width="1" fill="none" opacity="0.3" stroke-linecap="round"/>
+</svg>

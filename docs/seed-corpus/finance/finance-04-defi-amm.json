@@ -1,0 +1,82 @@
+{
+  "id": "finance-04",
+  "source_url": "https://chain.link/education/defi/automated-market-makers",
+  "domain": "finance",
+  "description": "Chainlink education article on how automated market makers (AMMs) work in DeFi",
+
+  "skeleton": {
+    "title": "Automated Market Makers (AMMs): How Decentralized Exchanges Work",
+    "url": "https://chain.link/education/defi/automated-market-makers",
+    "headings": [
+      "Automated Market Makers (AMMs)",
+      "The Problem with Order Books in DeFi",
+      "How AMMs Replace Traditional Market Making",
+      "Constant Product Formula (x × y = k)",
+      "Liquidity Pools and Liquidity Providers",
+      "Impermanent Loss Explained",
+      "Concentrated Liquidity (Uniswap v3)",
+      "Price Oracles and Manipulation Risks",
+      "Slippage and Price Impact",
+      "The Future of AMM Design"
+    ],
+    "intro_paragraphs": [
+      "Automated Market Makers (AMMs) are the core innovation that makes decentralized exchanges possible. Instead of matching buyers with sellers through an order book (like the NYSE or Nasdaq), AMMs use liquidity pools — smart contracts holding reserves of two tokens — and a mathematical formula to determine prices.",
+      "The most common AMM design uses the constant product formula: x × y = k, where x and y are the reserves of each token and k is a constant. As traders buy one token, its reserve decreases and its price automatically increases, and vice versa. This elegantly simple mechanism enables permissionless trading 24/7 without intermediaries.",
+      "However, AMMs introduce novel risks: liquidity providers face impermanent loss when token prices diverge, traders experience slippage on large orders, and the transparency of on-chain liquidity pools creates opportunities for sandwich attacks and other MEV extraction strategies."
+    ],
+    "meta_description": "Learn how Automated Market Makers power decentralized exchanges using liquidity pools, the constant product formula, and how impermanent loss affects providers."
+  },
+
+  "sample_chunk": "Impermanent loss occurs when a liquidity provider deposits tokens into an AMM pool and the price ratio of those tokens changes compared to when they were deposited. The constant product formula means that as external markets move the price, arbitrageurs rebalance the pool — buying the underpriced token and selling the overpriced one — until the pool price matches the external market. This rebalancing comes at the liquidity provider's expense: they end up holding more of the depreciating token and less of the appreciating one. The loss is called 'impermanent' because it reverts if prices return to the original ratio, but if the provider withdraws at a different ratio, the loss is realized. For a 2× price change in one token, the impermanent loss is approximately 5.7%. Concentrated liquidity, introduced by Uniswap v3, allows providers to allocate capital to specific price ranges, improving capital efficiency but amplifying impermanent loss within the selected range.",
+
+  "expected_classification": {
+    "domain": "decentralized finance / cryptocurrency",
+    "audience_level": "intermediate-advanced",
+    "key_themes": ["AMM design", "liquidity pools", "impermanent loss", "decentralized exchanges"]
+  },
+
+  "expected_terms": [
+    {
+      "term": "impermanent loss",
+      "expansion": null,
+      "definition": "The loss in value that liquidity providers experience when the price ratio of tokens in their pool changes. They end up with more of the token that dropped in price and less of the one that rose — they would have been better off just holding the tokens.",
+      "in_context": "In this article, impermanent loss is the key risk for liquidity providers — the AMM's automatic rebalancing mechanism systematically moves their holdings toward the losing token as prices diverge.",
+      "must_detect": true
+    },
+    {
+      "term": "liquidity provider",
+      "expansion": null,
+      "definition": "Someone who deposits tokens into a decentralized exchange's pool to enable trading. In return, they earn a share of the trading fees. They're providing the 'inventory' that makes trades possible, similar to how a currency exchange booth needs to hold both currencies.",
+      "in_context": "In this article, liquidity providers are the ones who bear impermanent loss — they supply the token reserves that the AMM uses for trading and are exposed to adverse rebalancing when prices change.",
+      "must_detect": true
+    },
+    {
+      "term": "constant product formula",
+      "expansion": null,
+      "definition": "The mathematical rule (x × y = k) that determines prices in most AMMs. The product of the two token reserves must always equal the same constant — so buying one token (reducing its reserve) automatically raises its price by increasing the ratio.",
+      "in_context": "In this article, the constant product formula is the pricing mechanism that causes impermanent loss — it forces the pool to rebalance in a way that systematically disadvantages liquidity providers when prices move.",
+      "must_detect": true
+    },
+    {
+      "term": "arbitrageurs",
+      "expansion": null,
+      "definition": "Traders who profit from price differences between markets. When a token is cheaper on a decentralized exchange than on a centralized exchange, they buy from the cheaper source and sell at the higher price until prices equalize.",
+      "in_context": "In this article, arbitrageurs are the agents who rebalance AMM pools — they buy underpriced tokens from the pool and sell overpriced ones, bringing the pool price in line with external markets at the liquidity provider's expense.",
+      "must_detect": true
+    },
+    {
+      "term": "concentrated liquidity",
+      "expansion": null,
+      "definition": "A newer AMM design where liquidity providers choose specific price ranges to provide liquidity for, rather than spreading it across all possible prices. This makes their capital work harder within that range but exposes them to greater losses if prices move outside it.",
+      "in_context": "In this article, concentrated liquidity (Uniswap v3) is presented as a capital-efficiency improvement that comes with the trade-off of amplified impermanent loss within the provider's selected price range.",
+      "must_detect": true
+    },
+    {
+      "term": "capital efficiency",
+      "expansion": null,
+      "definition": "How effectively deposited funds are used to facilitate trading. Higher capital efficiency means more trading can happen with the same amount of deposited tokens — less money sitting idle.",
+      "in_context": "In this article, capital efficiency is the benefit of concentrated liquidity — by focusing funds in a specific price range, providers can support more trading volume with less capital.",
+      "must_detect": true
+    }
+  ]
+}

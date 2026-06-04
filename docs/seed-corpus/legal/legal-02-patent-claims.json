@@ -1,0 +1,89 @@
+{
+  "id": "legal-02",
+  "source_url": "https://www.uspto.gov/patents/basics/patent-claims",
+  "domain": "legal",
+  "description": "USPTO guide to patent claim construction and infringement analysis",
+
+  "skeleton": {
+    "title": "Understanding Patent Claims: Construction, Scope, and Infringement",
+    "url": "https://www.uspto.gov/patents/basics/patent-claims",
+    "headings": [
+      "Understanding Patent Claims",
+      "What Is a Patent Claim?",
+      "Independent vs. Dependent Claims",
+      "Claim Construction",
+      "The Phillips Standard",
+      "Means-Plus-Function Limitations",
+      "The Doctrine of Equivalents",
+      "Claim Differentiation",
+      "Prosecution History Estoppel",
+      "Markman Hearings"
+    ],
+    "intro_paragraphs": [
+      "Patent claims define the legal boundaries of a patent's protection — they are the specific, numbered statements at the end of a patent document that describe exactly what the patent covers. Everything else in the patent (the description, diagrams, abstract) provides context, but the claims are what you can actually enforce.",
+      "Claim construction — the process of interpreting what the claim language means — is often the most critical step in patent litigation. The Federal Circuit has established that claims should be given their ordinary and customary meaning as understood by a person of ordinary skill in the art at the time of the invention.",
+      "This guide explains the anatomy of patent claims, how courts interpret ambiguous claim language, and the key doctrines that determine whether a product or process infringes a patent."
+    ],
+    "meta_description": "Guide to patent claims: how to read, interpret, and analyze patent claims for infringement, including claim construction and the doctrine of equivalents."
+  },
+
+  "sample_chunk": "When a claim uses the phrase 'means for [function]' without specifying the structure that performs it, courts apply 35 U.S.C. § 112(f) and treat it as a means-plus-function limitation. The claim is construed to cover the corresponding structure disclosed in the specification, plus equivalents thereof. If the specification fails to disclose adequate structure, the claim is invalid for indefiniteness. Separately, even when literal infringement cannot be shown — where the accused product does not meet every element of the claim — the patent holder may invoke the doctrine of equivalents. Under this doctrine, infringement occurs if the accused element performs substantially the same function, in substantially the same way, to achieve substantially the same result. However, prosecution history estoppel may bar the application of the doctrine if the patentee narrowed the claim during prosecution to overcome prior art rejections.",
+
+  "expected_classification": {
+    "domain": "patent law / intellectual property",
+    "audience_level": "intermediate-advanced",
+    "key_themes": ["patent claims", "claim construction", "infringement analysis"]
+  },
+
+  "expected_terms": [
+    {
+      "term": "means-plus-function limitation",
+      "expansion": null,
+      "definition": "A type of patent claim language where the inventor describes what a part of their invention DOES (the function) without specifying HOW it's built. Courts then look to the patent's detailed description to figure out what structures were actually intended.",
+      "in_context": "In this article, means-plus-function limitations are triggered by 'means for' language in claims, which courts interpret by looking at the structures described in the specification.",
+      "must_detect": true
+    },
+    {
+      "term": "specification",
+      "expansion": null,
+      "definition": "The detailed written description in a patent document that explains how the invention works, often with drawings. While the claims define legal rights, the specification provides the context courts use to understand what the claims mean.",
+      "in_context": "In this article, the specification is what courts examine to determine the corresponding structure when a claim uses means-plus-function language — if it doesn't adequately describe the structure, the claim is invalid.",
+      "must_detect": true
+    },
+    {
+      "term": "indefiniteness",
+      "expansion": null,
+      "definition": "A legal defect that invalidates a patent claim because it's too vague — if a person skilled in the field cannot understand the boundaries of what the claim covers, the claim fails the definiteness requirement.",
+      "in_context": "In this article, indefiniteness is the grounds for invalidating a means-plus-function claim when the specification doesn't adequately describe the structure that performs the claimed function.",
+      "must_detect": true
+    },
+    {
+      "term": "literal infringement",
+      "expansion": null,
+      "definition": "When an accused product or process matches every single element described in a patent claim, word for word. It's the most straightforward type of patent infringement — the product does exactly what the claim says.",
+      "in_context": "In this article, literal infringement is distinguished from the doctrine of equivalents — when a product doesn't literally match every claim element, the patent holder can still argue infringement if the differences are insubstantial.",
+      "must_detect": true
+    },
+    {
+      "term": "doctrine of equivalents",
+      "expansion": null,
+      "definition": "A legal principle that extends patent protection beyond the literal words of a claim — a product can still infringe if it does essentially the same thing, in essentially the same way, to get essentially the same result, even if the exact wording doesn't match.",
+      "in_context": "In this article, the doctrine of equivalents is the fallback infringement theory used when a product doesn't literally match every element of a patent claim but achieves the same function and result.",
+      "must_detect": true
+    },
+    {
+      "term": "prosecution history estoppel",
+      "expansion": null,
+      "definition": "A legal rule that prevents patent holders from using the doctrine of equivalents to reclaim ground they gave up during the patent application process. If you narrowed your claim to get the patent approved, you can't later argue the broader version should be enforced.",
+      "in_context": "In this article, prosecution history estoppel limits the doctrine of equivalents — a patentee who narrowed claims during prosecution to avoid prior art cannot later argue that the narrowed-away subject matter is still covered.",
+      "must_detect": true
+    },
+    {
+      "term": "prior art",
+      "expansion": null,
+      "definition": "Any evidence that an invention was already known before a patent was filed — existing products, published papers, earlier patents, or public demonstrations. If prior art shows the invention isn't new, the patent can be rejected or invalidated.",
+      "in_context": "In this article, prior art rejections are what force patentees to narrow their claims during prosecution, which then triggers prosecution history estoppel limiting the doctrine of equivalents.",
+      "must_detect": true
+    }
+  ]
+}

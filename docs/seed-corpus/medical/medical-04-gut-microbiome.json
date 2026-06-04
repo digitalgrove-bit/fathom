@@ -1,0 +1,88 @@
+{
+  "id": "medical-04",
+  "source_url": "https://www.health.harvard.edu/staying-healthy/the-gut-brain-connection",
+  "domain": "medical",
+  "description": "Harvard Health article on the gut-brain axis and microbiome's role in mental health",
+
+  "skeleton": {
+    "title": "The Gut-Brain Connection: How Your Microbiome Affects Mental Health",
+    "url": "https://www.health.harvard.edu/staying-healthy/the-gut-brain-connection",
+    "headings": [
+      "The Gut-Brain Connection",
+      "What Is the Gut Microbiome?",
+      "The Vagus Nerve Highway",
+      "Neurotransmitters Made in the Gut",
+      "Inflammation and Depression",
+      "Probiotics and Mental Health",
+      "Psychobiotics: A New Frontier",
+      "What the Research Shows",
+      "Practical Recommendations"
+    ],
+    "intro_paragraphs": [
+      "Scientists are discovering that the trillions of bacteria living in your digestive tract do far more than help digest food. The gut microbiome communicates directly with your brain through several pathways, influencing mood, anxiety, and even cognitive function.",
+      "This two-way communication system, known as the gut-brain axis, involves the vagus nerve, immune signaling molecules called cytokines, and neurotransmitters like serotonin — 90% of which is actually produced in the gut, not the brain.",
+      "Emerging research suggests that imbalances in gut bacteria (dysbiosis) may contribute to conditions including depression, anxiety, and irritable bowel syndrome, opening the door to microbiome-targeted therapies."
+    ],
+    "meta_description": "Learn how the gut microbiome communicates with the brain through the vagus nerve, neurotransmitters, and immune signals, and how it affects mental health."
+  },
+
+  "sample_chunk": "The vagus nerve — the longest cranial nerve in the body — serves as the primary communication highway between the gut and the brain. Gut bacteria produce short-chain fatty acids (SCFAs) like butyrate, propionate, and acetate through fermentation of dietary fiber. These SCFAs stimulate enteroendocrine cells in the intestinal lining, which in turn signal the vagus nerve. Additionally, certain bacterial strains directly produce neurotransmitters: Lactobacillus species produce GABA, Escherichia produce serotonin precursors, and Bifidobacterium produce B vitamins essential for neurotransmitter synthesis. When dysbiosis occurs — an imbalance favoring pro-inflammatory species — the intestinal barrier weakens (sometimes called 'leaky gut'), allowing bacterial lipopolysaccharides to enter the bloodstream and trigger systemic inflammation via toll-like receptor 4 (TLR4) activation.",
+
+  "expected_classification": {
+    "domain": "gastroenterology / neuroscience",
+    "audience_level": "intermediate",
+    "key_themes": ["gut-brain axis", "microbiome", "neurotransmitters", "mental health"]
+  },
+
+  "expected_terms": [
+    {
+      "term": "vagus nerve",
+      "expansion": null,
+      "definition": "The longest nerve running from the brain to the abdomen, carrying signals in both directions between the brain and the digestive system. It's the main 'phone line' connecting your gut to your brain.",
+      "in_context": "In this article, the vagus nerve is the primary communication pathway that gut bacteria use to influence brain function, stimulated by chemicals the bacteria produce during digestion.",
+      "must_detect": true
+    },
+    {
+      "term": "short-chain fatty acids",
+      "expansion": null,
+      "definition": "Small molecules produced when gut bacteria break down dietary fiber. They serve as fuel for the cells lining the intestine and also act as chemical messengers that influence the immune system and brain.",
+      "in_context": "In this article, short-chain fatty acids like butyrate are the signaling molecules that gut bacteria produce from fiber, which then stimulate cells to send messages through the vagus nerve to the brain.",
+      "must_detect": true
+    },
+    {
+      "term": "enteroendocrine cells",
+      "expansion": null,
+      "definition": "Specialized sensor cells scattered throughout the lining of the intestines that detect chemicals in the gut and respond by releasing hormones and signals — acting as a communication bridge between digestion and the nervous system.",
+      "in_context": "In this article, enteroendocrine cells are the intermediary that detects short-chain fatty acids from gut bacteria and relays that information to the vagus nerve.",
+      "must_detect": true
+    },
+    {
+      "term": "GABA",
+      "expansion": "gamma-aminobutyric acid",
+      "definition": "A brain chemical that calms nervous activity. It's the brain's main 'brake pedal' — it slows down nerve signals and promotes feelings of calm and relaxation. Low levels are associated with anxiety.",
+      "in_context": "In this article, GABA is one of the neurotransmitters directly produced by certain gut bacteria (Lactobacillus), suggesting a mechanism by which gut bacteria can directly influence anxiety and mood.",
+      "must_detect": true
+    },
+    {
+      "term": "dysbiosis",
+      "expansion": null,
+      "definition": "An imbalance in the community of microorganisms living in the gut, where harmful or inflammatory bacteria outnumber the beneficial ones. Think of it as the ecosystem in your gut getting thrown out of balance.",
+      "in_context": "In this article, dysbiosis is the condition that weakens the intestinal barrier and triggers inflammation, potentially contributing to depression and anxiety through the gut-brain axis.",
+      "must_detect": true
+    },
+    {
+      "term": "lipopolysaccharides",
+      "expansion": null,
+      "definition": "Molecules found on the outer surface of certain bacteria that trigger a strong immune response when they enter the bloodstream. The immune system treats them as a danger signal and mounts an inflammatory response.",
+      "in_context": "In this article, lipopolysaccharides leak through the weakened intestinal barrier during dysbiosis and enter the bloodstream, triggering body-wide inflammation that may affect brain function and mood.",
+      "must_detect": true
+    },
+    {
+      "term": "TLR4",
+      "expansion": "toll-like receptor 4",
+      "definition": "A protein on immune cells that acts as a molecular alarm sensor — it detects bacterial components (especially lipopolysaccharides) and triggers the immune system's inflammatory response when it finds them.",
+      "in_context": "In this article, TLR4 is the immune sensor that detects escaped bacterial lipopolysaccharides in the bloodstream and activates the inflammatory cascade linked to depression.",
+      "must_detect": true
+    }
+  ]
+}

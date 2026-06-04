@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- C2: Blue F with a bold rust underline — mirrors the app's term-underline UX -->
+  <defs>
+    <linearGradient id="bgC2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b2838"/>
+      <stop offset="100%" stop-color="#0d1b2a"/>
+    </linearGradient>
+    <linearGradient id="fGradC2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4fc3f7"/>
+      <stop offset="100%" stop-color="#0288d1"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bgC2)"/>
+  <text x="38" y="86" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold" fill="url(#fGradC2)">F</text>
+  <!-- Bold rust underline — the signature -->
+  <line x1="36" y1="94" x2="92" y2="94" stroke="#d9a07f" stroke-width="4" stroke-linecap="round"/>
+</svg>

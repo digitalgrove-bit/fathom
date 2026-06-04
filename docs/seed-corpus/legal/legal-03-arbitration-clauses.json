@@ -1,0 +1,82 @@
+{
+  "id": "legal-03",
+  "source_url": "https://www.nolo.com/legal-encyclopedia/arbitration-clauses-contracts",
+  "domain": "legal",
+  "description": "Nolo article on mandatory arbitration clauses in consumer and employment contracts",
+
+  "skeleton": {
+    "title": "Mandatory Arbitration Clauses: What You Need to Know",
+    "url": "https://www.nolo.com/legal-encyclopedia/arbitration-clauses-contracts",
+    "headings": [
+      "Mandatory Arbitration Clauses",
+      "What Is Arbitration?",
+      "How Arbitration Differs from Litigation",
+      "Binding vs. Non-Binding Arbitration",
+      "The Federal Arbitration Act",
+      "Class Action Waivers",
+      "Unconscionability Challenges",
+      "Procedural vs. Substantive Unconscionability",
+      "Recent Supreme Court Rulings",
+      "Your Rights Under State Law"
+    ],
+    "intro_paragraphs": [
+      "If you've signed a cell phone contract, employment agreement, or credit card application, you've almost certainly agreed to a mandatory arbitration clause — a provision requiring you to resolve disputes through private arbitration rather than going to court.",
+      "Arbitration is a form of alternative dispute resolution (ADR) where a neutral third party (the arbitrator) hears both sides and issues a decision. Unlike court proceedings, arbitration typically offers no jury, limited discovery, restricted appeal rights, and confidential proceedings.",
+      "Critics argue that mandatory arbitration tilts the playing field toward corporations by eliminating class actions, limiting evidence-gathering, and often requiring consumers to arbitrate in inconvenient locations under rules selected by the company."
+    ],
+    "meta_description": "Learn how mandatory arbitration clauses in contracts affect your legal rights, including class action waivers, unconscionability defenses, and recent court rulings."
+  },
+
+  "sample_chunk": "Courts may refuse to enforce an arbitration clause if it is found to be unconscionable. Unconscionability has two prongs: procedural and substantive. Procedural unconscionability examines the circumstances of contract formation — was the arbitration clause buried in fine print? Was it presented on a take-it-or-leave-it basis (a contract of adhesion)? Did the weaker party have meaningful opportunity to negotiate? Substantive unconscionability looks at the actual terms — does the clause impose prohibitively high arbitral fees? Does it require arbitration in a distant forum? Does it shorten the statute of limitations for bringing claims? Some states require both prongs to be satisfied, while others use a sliding scale where a strong showing on one prong compensates for a weaker showing on the other. The Supreme Court's holding in AT&T Mobility v. Concepcion, however, significantly limited states' ability to invalidate arbitration clauses under general unconscionability doctrines when doing so would conflict with the Federal Arbitration Act's pro-arbitration policy.",
+
+  "expected_classification": {
+    "domain": "contract law / arbitration",
+    "audience_level": "intermediate",
+    "key_themes": ["arbitration clauses", "unconscionability", "consumer rights", "contract enforcement"]
+  },
+
+  "expected_terms": [
+    {
+      "term": "unconscionable",
+      "expansion": null,
+      "definition": "So unfair or one-sided that a court will refuse to enforce it. A contract term is unconscionable when it takes unreasonable advantage of one party — typically because they had no real bargaining power and the terms are shockingly unfair.",
+      "in_context": "In this article, unconscionability is the main legal defense consumers use to challenge mandatory arbitration clauses, requiring proof of unfairness in both how the contract was formed and what it says.",
+      "must_detect": true
+    },
+    {
+      "term": "contract of adhesion",
+      "expansion": null,
+      "definition": "A take-it-or-leave-it contract drafted entirely by one party (usually a large company) with no room for the other party to negotiate terms. Cell phone agreements, software licenses, and credit card agreements are common examples.",
+      "in_context": "In this article, contracts of adhesion are relevant to the procedural unconscionability analysis — an arbitration clause presented on a take-it-or-leave-it basis suggests the consumer had no meaningful choice.",
+      "must_detect": true
+    },
+    {
+      "term": "arbitral fees",
+      "expansion": null,
+      "definition": "The costs charged by the arbitration organization and the arbitrator for handling a dispute — filing fees, hearing fees, and the arbitrator's hourly or daily rate. These can range from hundreds to thousands of dollars.",
+      "in_context": "In this article, prohibitively high arbitral fees are cited as a factor in substantive unconscionability — if the costs of arbitration effectively prevent a consumer from pursuing their claim, the clause may be unenforceable.",
+      "must_detect": true
+    },
+    {
+      "term": "forum",
+      "expansion": null,
+      "definition": "In legal contexts, the specific location or venue where a dispute is heard — which city, state, or court. Requiring arbitration in a distant forum means the person must travel far from home to participate in the proceedings.",
+      "in_context": "In this article, requiring arbitration in a distant forum is one factor that can make an arbitration clause substantively unconscionable by making it impractical for consumers to pursue their claims.",
+      "must_detect": true
+    },
+    {
+      "term": "statute of limitations",
+      "expansion": null,
+      "definition": "A legal deadline for filing a lawsuit or claim. Once this time period expires (typically 1-6 years depending on the type of claim), you lose the right to bring that claim, regardless of its merit.",
+      "in_context": "In this article, arbitration clauses that shorten the statute of limitations are flagged as potentially unconscionable — reducing the time consumers have to bring claims below what the law normally allows.",
+      "must_detect": true
+    },
+    {
+      "term": "sliding scale",
+      "expansion": null,
+      "definition": "In this legal context, a balancing approach where courts weigh two factors against each other — a very strong showing on one factor can compensate for a weaker showing on the other, rather than requiring both to be independently satisfied.",
+      "in_context": "In this article, the sliding scale is one approach courts use for unconscionability analysis — overwhelming procedural unfairness can compensate for moderate substantive unfairness, or vice versa.",
+      "must_detect": true
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+/* Fathom Content Styles — injected into web pages */
+/* All classes prefixed cr- to avoid conflicts with page styles */
+
+.cr-term {
+  text-decoration: underline;
+  text-decoration-color: #d9a07f;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 2px;
+  cursor: pointer;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+
+.cr-term:hover {
+  text-decoration-color: #c4855e;
+  background: rgba(74, 144, 217, 0.08);
+  border-radius: 2px;
+}
+
+/* Popover */
+.cr-popover {
+  width: 380px;
+  max-width: calc(100vw - 32px);
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15), 0 2px 8px rgba(0, 0, 0, 0.08);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #333;
+  overflow: hidden;
+}
+
+.cr-popover-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid #eee;
+  background: #fafafa;
+}
+
+.cr-popover-term {
+  font-weight: 700;
+  font-size: 15px;
+  color: #1a1a1a;
+}
+
+.cr-popover-expansion {
+  font-weight: 400;
+  color: #666;
+  font-size: 13px;
+}
+
+.cr-popover-close {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #999;
+  padding: 0 4px;
+  line-height: 1;
+}
+
+.cr-popover-close:hover {
+  color: #333;
+}
+
+.cr-popover-body {
+  padding: 12px 16px;
+}
+
+.cr-popover-definition {
+  margin: 0 0 10px;
+  color: #333;
+}
+
+.cr-popover-bridge {
+  margin: 0 0 10px;
+  color: #555;
+  font-size: 13px;
+  font-style: italic;
+  padding: 8px 10px;
+  background: #f8f9fa;
+  border-radius: 6px;
+  border-left: 3px solid #d9a07f;
+}
+
+.cr-popover-resources {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+}
+
+.cr-popover-resources-title {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #888;
+  margin-bottom: 6px;
+}
+
+.cr-popover-link {
+  display: block;
+  color: #d9a07f;
+  text-decoration: none;
+  font-size: 13px;
+  padding: 3px 0;
+}
+
+.cr-popover-link:hover {
+  text-decoration: underline;
+}
+
+.cr-popover-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  border-top: 1px solid #eee;
+  background: #fafafa;
+}
+
+.cr-popover-dismiss {
+  background: #f0f0f0;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 13px;
+  cursor: pointer;
+  color: #333;
+}
+
+.cr-popover-dismiss:hover {
+  background: #e0e0e0;
+}
+
+.cr-popover-learn-more {
+  color: #d9a07f;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.cr-popover-learn-more:hover {
+  text-decoration: underline;
+}

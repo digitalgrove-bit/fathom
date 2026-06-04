@@ -1,0 +1,82 @@
+{
+  "id": "science-02",
+  "source_url": "https://www.scientificamerican.com/article/quantum-entanglement-explained",
+  "domain": "science",
+  "description": "Scientific American article on quantum entanglement, Bell's theorem, and quantum computing implications",
+
+  "skeleton": {
+    "title": "Quantum Entanglement: The Spooky Connection That Powers Quantum Computing",
+    "url": "https://www.scientificamerican.com/article/quantum-entanglement-explained",
+    "headings": [
+      "Quantum Entanglement Explained",
+      "What Is Entanglement?",
+      "The EPR Paradox",
+      "Bell's Theorem and Experimental Tests",
+      "How Entanglement Is Created",
+      "Entanglement and Quantum Computing",
+      "Qubits and Superposition",
+      "Quantum Teleportation",
+      "Decoherence: Why Quantum Is Hard",
+      "The Road to Quantum Advantage"
+    ],
+    "intro_paragraphs": [
+      "Quantum entanglement is one of the strangest phenomena in physics: two particles can become linked in such a way that measuring one instantly determines the state of the other, no matter how far apart they are. Einstein famously called it 'spooky action at a distance.'",
+      "For decades, physicists debated whether entanglement reflected a genuine physical connection or was simply a result of hidden variables — pre-existing information that only appeared random. Bell's theorem, and subsequent experimental tests, proved that no local hidden variable theory can reproduce the predictions of quantum mechanics.",
+      "Today, entanglement is not just a philosophical curiosity — it's a practical resource. Quantum computers exploit entanglement and superposition to perform certain calculations exponentially faster than classical computers, and quantum networks use entanglement for provably secure communication."
+    ],
+    "meta_description": "Understanding quantum entanglement: from Einstein's 'spooky action at a distance' to its role in quantum computing, teleportation, and secure communication."
+  },
+
+  "sample_chunk": "In a quantum computer, information is stored in qubits — quantum bits that can exist in a superposition of both 0 and 1 simultaneously, unlike classical bits that must be definitively one or the other. When multiple qubits are entangled, they form a correlated system whose collective state cannot be described by specifying each qubit independently. This is what gives quantum computers their power: n entangled qubits can represent 2ⁿ states simultaneously. However, quantum states are extraordinarily fragile. Decoherence — the loss of quantum behavior through interaction with the environment — is the primary engineering challenge. When a qubit interacts with surrounding atoms, photons, or electromagnetic fields, its superposition collapses, destroying the quantum information. Quantum error correction codes like the surface code encode logical qubits across many physical qubits, detecting and correcting errors without measuring (and thus collapsing) the protected quantum state.",
+
+  "expected_classification": {
+    "domain": "quantum physics / quantum computing",
+    "audience_level": "intermediate",
+    "key_themes": ["quantum entanglement", "qubits", "decoherence", "quantum computing"]
+  },
+
+  "expected_terms": [
+    {
+      "term": "qubits",
+      "expansion": "quantum bits",
+      "definition": "The basic unit of information in a quantum computer. Unlike a regular computer bit that is either 0 or 1, a qubit can be both 0 and 1 at the same time (until measured), which is what gives quantum computers their potential speed advantage.",
+      "in_context": "In this article, qubits are the quantum analog of classical bits — their ability to exist in superposition and become entangled with other qubits is what enables quantum computers to represent exponentially many states simultaneously.",
+      "must_detect": true
+    },
+    {
+      "term": "superposition",
+      "expansion": null,
+      "definition": "A quantum state where a particle exists in multiple states at once — like a coin spinning in the air that is neither heads nor tails until it lands. Measuring the particle forces it to 'choose' one definite state.",
+      "in_context": "In this article, superposition is the property that allows each qubit to represent both 0 and 1 simultaneously, which combined with entanglement lets n qubits represent 2ⁿ states at once.",
+      "must_detect": true
+    },
+    {
+      "term": "decoherence",
+      "expansion": null,
+      "definition": "The process by which a quantum system loses its special quantum properties (like superposition) through unwanted interaction with its surroundings. It's like a sand castle being slowly eroded — environmental noise destroys the delicate quantum state.",
+      "in_context": "In this article, decoherence is identified as the primary engineering challenge for quantum computers — interactions with surrounding particles collapse qubit superpositions and destroy quantum information.",
+      "must_detect": true
+    },
+    {
+      "term": "quantum error correction",
+      "expansion": null,
+      "definition": "Techniques that protect quantum information from errors caused by decoherence and noise by spreading the information across many physical qubits. If some qubits get corrupted, the others contain enough redundancy to recover the original information.",
+      "in_context": "In this article, quantum error correction (using codes like the surface code) is the engineering solution to decoherence — encoding logical qubits across many physical qubits to detect and fix errors without collapsing the quantum state.",
+      "must_detect": true
+    },
+    {
+      "term": "surface code",
+      "expansion": null,
+      "definition": "A leading approach to quantum error correction that arranges physical qubits in a grid pattern, using neighboring qubits to check each other for errors. It's considered practical because it only requires each qubit to interact with its immediate neighbors.",
+      "in_context": "In this article, the surface code is mentioned as an example of quantum error correction that encodes logical qubits across many physical qubits to protect against decoherence-induced errors.",
+      "must_detect": true
+    },
+    {
+      "term": "logical qubits",
+      "expansion": null,
+      "definition": "Error-corrected qubits built from many physical qubits working together. While individual physical qubits are error-prone, a logical qubit uses redundancy across many physical qubits to reliably store and process quantum information.",
+      "in_context": "In this article, logical qubits are the error-protected units created by surface code encoding — many noisy physical qubits combine to form one reliable logical qubit.",
+      "must_detect": true
+    }
+  ]
+}

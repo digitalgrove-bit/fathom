@@ -1,0 +1,98 @@
+{
+  "id": "medical-03",
+  "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2031054",
+  "domain": "medical",
+  "description": "NEJM article on CRISPR-Cas9 gene therapy for sickle cell disease",
+
+  "skeleton": {
+    "title": "CRISPR-Cas9 Gene Editing for Sickle Cell Disease: Clinical Trial Results",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2031054",
+    "headings": [
+      "CRISPR-Cas9 Gene Editing for Sickle Cell Disease",
+      "Abstract",
+      "Background",
+      "Pathophysiology of Sickle Cell Disease",
+      "Methods",
+      "Autologous Stem Cell Collection and Editing",
+      "Myeloablative Conditioning",
+      "Engraftment and Monitoring",
+      "Results",
+      "Fetal Hemoglobin Induction",
+      "Adverse Events",
+      "Discussion"
+    ],
+    "intro_paragraphs": [
+      "Sickle cell disease (SCD) is caused by a single point mutation in the HBB gene encoding the β-globin subunit of hemoglobin. This missense mutation leads to polymerization of deoxygenated hemoglobin S (HbS), causing red blood cells to adopt a rigid, sickle shape that obstructs microvascular flow.",
+      "We report the first clinical results of an ex vivo CRISPR-Cas9 gene editing approach targeting the BCL11A erythroid enhancer in autologous CD34+ hematopoietic stem and progenitor cells. By disrupting BCL11A's silencing of γ-globin, this approach reactivates fetal hemoglobin (HbF) production to counteract HbS polymerization.",
+      "Patients underwent myeloablative conditioning with busulfan before infusion of the edited cells. We report outcomes at 12 months for the first 5 patients, including sustained elevation of HbF and elimination of vaso-occlusive crises."
+    ],
+    "meta_description": "First clinical trial results of CRISPR-Cas9 gene editing to treat sickle cell disease by reactivating fetal hemoglobin production."
+  },
+
+  "sample_chunk": "CD34+ hematopoietic stem and progenitor cells were mobilized from patients using plerixafor and collected via apheresis. The cells were electroporated ex vivo with Cas9 ribonucleoprotein complexes targeting the BCL11A erythroid-specific enhancer at the +58 region. Editing efficiency, assessed by next-generation sequencing, ranged from 68% to 85% across patients. Following myeloablative conditioning with intravenous busulfan (3.2 mg/kg/day for 4 days), the edited cells were infused. Neutrophil engraftment occurred at a median of 18 days, and platelet engraftment at 42 days. At 12 months, total hemoglobin levels were stable at 11-13 g/dL, with HbF comprising 30-45% of total hemoglobin — well above the 20% threshold considered pancellularly protective against sickling.",
+
+  "expected_classification": {
+    "domain": "hematology / gene therapy",
+    "audience_level": "advanced",
+    "key_themes": ["CRISPR gene editing", "sickle cell disease", "fetal hemoglobin", "stem cell therapy"]
+  },
+
+  "expected_terms": [
+    {
+      "term": "CD34+",
+      "expansion": null,
+      "definition": "A marker found on the surface of blood-forming stem cells — the cells in your body that can develop into all types of blood cells. Doctors use this marker to identify and collect these valuable stem cells from the blood.",
+      "in_context": "In this article, CD34+ cells are the blood-forming stem cells collected from patients, edited with CRISPR, and infused back to produce healthy red blood cells.",
+      "must_detect": true
+    },
+    {
+      "term": "plerixafor",
+      "expansion": null,
+      "definition": "A drug that coaxes blood-forming stem cells to move from the bone marrow (where they normally live) into the bloodstream, making them easier to collect for medical procedures.",
+      "in_context": "In this article, plerixafor is used to push patients' stem cells into the bloodstream so they can be collected, edited with CRISPR, and returned.",
+      "must_detect": true
+    },
+    {
+      "term": "apheresis",
+      "expansion": null,
+      "definition": "A medical procedure that separates blood into its components using a machine — keeping the desired cells (like stem cells) and returning the rest of the blood to the patient. Like filtering specific items out of a flowing stream.",
+      "in_context": "In this article, apheresis is how CD34+ stem cells are collected from the patient's blood after plerixafor has mobilized them from the bone marrow.",
+      "must_detect": true
+    },
+    {
+      "term": "electroporated",
+      "expansion": null,
+      "definition": "Treated with brief electrical pulses that temporarily open tiny pores in cell walls, allowing molecules (like gene-editing tools) to enter the cell. The pores close naturally afterward and the cell survives.",
+      "in_context": "In this article, electroporation is the method used to deliver the CRISPR-Cas9 editing machinery into the collected stem cells outside the body.",
+      "must_detect": true
+    },
+    {
+      "term": "ribonucleoprotein complexes",
+      "expansion": null,
+      "definition": "Packages made of the Cas9 cutting protein already attached to its guide RNA — a ready-to-use gene-editing tool delivered directly to cells, rather than giving cells instructions to build the tool themselves.",
+      "in_context": "In this article, Cas9 ribonucleoprotein complexes are the pre-assembled CRISPR editing tools delivered into stem cells via electroporation.",
+      "must_detect": true
+    },
+    {
+      "term": "myeloablative conditioning",
+      "expansion": null,
+      "definition": "An intensive chemotherapy treatment that destroys a patient's existing bone marrow to make room for new, transplanted stem cells. It clears out the old blood-forming cells so the edited ones can take over.",
+      "in_context": "In this article, myeloablative conditioning with busulfan destroys patients' existing bone marrow before the CRISPR-edited stem cells are infused, allowing the edited cells to establish themselves.",
+      "must_detect": true
+    },
+    {
+      "term": "neutrophil engraftment",
+      "expansion": null,
+      "definition": "The point after a stem cell transplant when the new cells start producing enough white blood cells (neutrophils) on their own — a key sign that the transplanted cells have settled into the bone marrow and are working.",
+      "in_context": "In this article, neutrophil engraftment at 18 days shows the CRISPR-edited stem cells successfully established themselves in patients' bone marrow and began producing blood cells.",
+      "must_detect": true
+    },
+    {
+      "term": "HbF",
+      "expansion": "fetal hemoglobin",
+      "definition": "A form of the oxygen-carrying protein in blood that is normally produced before birth and during infancy, then shut off. It grabs oxygen more tightly than adult hemoglobin, and importantly, it doesn't cause the sickling that the mutant adult form does.",
+      "in_context": "In this article, reactivating HbF production is the therapeutic goal — at 30-45% of total hemoglobin, it provides enough normal oxygen-carrying capacity to prevent red blood cells from sickling.",
+      "must_detect": true
+    }
+  ]
+}

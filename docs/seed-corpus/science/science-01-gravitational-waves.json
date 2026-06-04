@@ -1,0 +1,88 @@
+{
+  "id": "science-01",
+  "source_url": "https://www.ligo.caltech.edu/page/what-are-gw",
+  "domain": "science",
+  "description": "LIGO Caltech page explaining gravitational wave detection with laser interferometry",
+
+  "skeleton": {
+    "title": "Gravitational Waves: Ripples in Spacetime",
+    "url": "https://www.ligo.caltech.edu/page/what-are-gw",
+    "headings": [
+      "What Are Gravitational Waves?",
+      "Einstein's Prediction",
+      "How Gravitational Waves Are Generated",
+      "Binary Neutron Star Mergers",
+      "How LIGO Detects Gravitational Waves",
+      "Laser Interferometry",
+      "Strain Sensitivity",
+      "Multi-Messenger Astronomy",
+      "What We've Learned So Far"
+    ],
+    "intro_paragraphs": [
+      "Gravitational waves are ripples in the fabric of spacetime caused by the most violent events in the universe — colliding black holes, merging neutron stars, and exploding supernovae. Predicted by Einstein's general theory of relativity in 1916, they were first directly detected by LIGO in September 2015.",
+      "As a gravitational wave passes through space, it alternately stretches and compresses distances along perpendicular axes. The effect is extraordinarily tiny: a wave from a black hole merger a billion light-years away changes the distance between objects by less than a thousandth the diameter of a proton.",
+      "LIGO detects these minuscule distortions using laser interferometry — splitting a laser beam along two 4-kilometer arms and measuring the infinitesimal difference in the light's round-trip travel time when a gravitational wave alters the arm lengths."
+    ],
+    "meta_description": "Learn what gravitational waves are, how they're produced by cosmic events, and how LIGO uses laser interferometry to detect spacetime ripples."
+  },
+
+  "sample_chunk": "LIGO uses a Michelson interferometer with Fabry-Pérot cavities to achieve the sensitivity needed to detect gravitational waves. A laser beam is split by a beam splitter and sent down two perpendicular arms, each 4 kilometers long. Mirrors at the end of each arm reflect the light back, and the returning beams recombine at the beam splitter. When the arms are exactly the same length, the light waves destructively interfere — canceling each other out so that no light reaches the photodetector. A passing gravitational wave stretches one arm while compressing the other, creating a tiny path-length difference that shifts the interference pattern, allowing some light to reach the detector. The strain sensitivity of Advanced LIGO is approximately 10⁻²³, meaning it can detect changes in arm length of about 10⁻¹⁹ meters — roughly one ten-thousandth the diameter of a proton. Seismic isolation systems, including multi-stage pendulum suspensions, protect the mirrors from ground vibration that would otherwise overwhelm the gravitational wave signal.",
+
+  "expected_classification": {
+    "domain": "astrophysics / gravitational wave detection",
+    "audience_level": "intermediate",
+    "key_themes": ["gravitational waves", "laser interferometry", "LIGO", "spacetime"]
+  },
+
+  "expected_terms": [
+    {
+      "term": "Michelson interferometer",
+      "expansion": null,
+      "definition": "A precision instrument that splits a beam of light into two paths, sends them in different directions, and recombines them. By comparing how the two beams interact when they rejoin, scientists can detect incredibly tiny differences in the distances each beam traveled.",
+      "in_context": "In this article, the Michelson interferometer is the fundamental design of LIGO's detector — gravitational waves create a tiny difference in the two arm lengths that shifts the light interference pattern.",
+      "must_detect": true
+    },
+    {
+      "term": "Fabry-Pérot cavities",
+      "expansion": null,
+      "definition": "An arrangement of two highly reflective mirrors facing each other that bounces light back and forth hundreds of times before it exits. This multiplies the effective path length the light travels, making the detector far more sensitive to tiny changes.",
+      "in_context": "In this article, Fabry-Pérot cavities are added to LIGO's arms to effectively multiply the light path from 4 km to hundreds of kilometers, boosting sensitivity to gravitational wave-induced length changes.",
+      "must_detect": true
+    },
+    {
+      "term": "beam splitter",
+      "expansion": null,
+      "definition": "An optical device that divides a single beam of light into two separate beams going in different directions. It's like a half-silvered mirror — some light passes through and some reflects.",
+      "in_context": "In this article, the beam splitter is the component that divides LIGO's laser into two beams, one for each arm, and then recombines them to detect interference patterns.",
+      "must_detect": true
+    },
+    {
+      "term": "destructively interfere",
+      "expansion": null,
+      "definition": "When two light waves combine in a way that their peaks align with each other's valleys, canceling each other out. The result is dimmer light or complete darkness — the waves effectively erase each other.",
+      "in_context": "In this article, destructive interference is the baseline state of LIGO — when both arms are equal length, the returning light waves cancel out perfectly, so any light reaching the detector signals a disturbance like a gravitational wave.",
+      "must_detect": true
+    },
+    {
+      "term": "strain sensitivity",
+      "expansion": null,
+      "definition": "A measure of how small a relative change in distance an instrument can detect. A strain of 10⁻²³ means the detector can sense a change that's 0.00000000000000000000001 times the original distance — unimaginably tiny.",
+      "in_context": "In this article, LIGO's strain sensitivity of 10⁻²³ is what allows it to detect arm length changes smaller than a proton — the precision needed to observe gravitational waves from distant cosmic events.",
+      "must_detect": true
+    },
+    {
+      "term": "photodetector",
+      "expansion": null,
+      "definition": "A sensor that converts light into electrical signals, measuring how much light hits it. In LIGO, it's the component that registers when the two returning laser beams don't perfectly cancel — signaling a potential gravitational wave.",
+      "in_context": "In this article, the photodetector is what registers light that shouldn't be there — in the undisturbed state, no light reaches it due to destructive interference, so any detected light indicates a gravitational wave passed through.",
+      "must_detect": true
+    },
+    {
+      "term": "seismic isolation",
+      "expansion": null,
+      "definition": "Engineering systems designed to shield sensitive equipment from ground vibrations caused by earthquakes, traffic, ocean waves, and other sources. They use combinations of springs, pendulums, and active feedback systems to keep the equipment still.",
+      "in_context": "In this article, seismic isolation systems with multi-stage pendulums protect LIGO's mirrors from ground vibrations that are billions of times larger than the gravitational wave signals being measured.",
+      "must_detect": true
+    }
+  ]
+}

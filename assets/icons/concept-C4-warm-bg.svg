@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- C4: Deep rust/navy split background with blue F — inverted warmth -->
+  <defs>
+    <linearGradient id="bgC4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b2838"/>
+      <stop offset="70%" stop-color="#2a1a10"/>
+      <stop offset="100%" stop-color="#3d2415"/>
+    </linearGradient>
+    <linearGradient id="fGradC4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4fc3f7"/>
+      <stop offset="100%" stop-color="#81d4fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bgC4)"/>
+  <text x="38" y="90" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="bold" fill="url(#fGradC4)">F</text>
+  <!-- Rust accent line -->
+  <line x1="36" y1="97" x2="92" y2="97" stroke="#d9a07f" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+</svg>

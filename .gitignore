@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.js.map
+.DS_Store
+
+# Local Claude Code skills/config (not part of the extension)
+claude-skillz/
+.claude/
+CLAUDE.md

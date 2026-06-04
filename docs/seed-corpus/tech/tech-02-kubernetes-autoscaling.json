@@ -1,0 +1,87 @@
+{
+  "id": "tech-02",
+  "source_url": "https://learnk8s.io/kubernetes-autoscaling",
+  "domain": "tech",
+  "description": "Tutorial on Kubernetes horizontal pod autoscaling with custom metrics",
+
+  "skeleton": {
+    "title": "Kubernetes Autoscaling: HPA, VPA, and Custom Metrics",
+    "url": "https://learnk8s.io/kubernetes-autoscaling",
+    "headings": [
+      "Kubernetes Autoscaling: HPA, VPA, and Custom Metrics",
+      "Why Autoscaling Matters",
+      "Horizontal Pod Autoscaler (HPA)",
+      "Vertical Pod Autoscaler (VPA)",
+      "Custom Metrics with Prometheus",
+      "Scaling Based on Queue Depth",
+      "Cluster Autoscaler",
+      "Best Practices"
+    ],
+    "intro_paragraphs": [
+      "Autoscaling in Kubernetes means automatically adjusting the number of running pods or the resources allocated to them based on real-time demand. Getting it right is crucial for balancing cost and performance.",
+      "Kubernetes offers three main autoscaling mechanisms: the Horizontal Pod Autoscaler (HPA), which adds or removes pod replicas; the Vertical Pod Autoscaler (VPA), which adjusts CPU and memory requests; and the Cluster Autoscaler, which adds or removes nodes.",
+      "In this guide, we'll configure HPA with custom Prometheus metrics to scale a worker deployment based on RabbitMQ queue depth — a common pattern for async workloads."
+    ],
+    "meta_description": "Learn how to configure Kubernetes autoscaling with HPA, VPA, custom Prometheus metrics, and cluster autoscaler."
+  },
+
+  "sample_chunk": "The Horizontal Pod Autoscaler watches a set of metrics and calculates the desired replica count using the formula: desiredReplicas = ceil(currentReplicas × (currentMetricValue / desiredMetricValue)). By default, HPA uses CPU utilization from the metrics-server, but for async workloads this is misleading — a worker pod might be idle on CPU while its RabbitMQ queue backs up. To fix this, we deploy a Prometheus adapter that exposes custom metrics through the Kubernetes aggregation layer. The adapter queries PromQL expressions and serves them via the custom.metrics.k8s.io API group, allowing HPA to scale based on rabbitmq_queue_messages_ready instead of CPU.",
+
+  "expected_classification": {
+    "domain": "Kubernetes / container orchestration",
+    "audience_level": "intermediate",
+    "key_themes": ["autoscaling", "custom metrics", "container orchestration"]
+  },
+
+  "expected_terms": [
+    {
+      "term": "HPA",
+      "expansion": "Horizontal Pod Autoscaler",
+      "definition": "A Kubernetes feature that automatically increases or decreases the number of copies of your application running based on how busy they are — like adding more cashiers when a store gets crowded.",
+      "in_context": "In this article, HPA is being configured to scale worker pods based on message queue depth rather than CPU usage.",
+      "must_detect": true
+    },
+    {
+      "term": "replica count",
+      "expansion": null,
+      "definition": "The number of identical copies of an application running at the same time. More replicas means more capacity to handle work.",
+      "in_context": "In this article, the replica count is what HPA automatically adjusts — increasing it when the queue grows and decreasing it when the queue shrinks.",
+      "must_detect": true
+    },
+    {
+      "term": "metrics-server",
+      "expansion": null,
+      "definition": "A built-in Kubernetes component that collects basic resource usage data (like CPU and memory) from all running containers and makes it available for autoscaling decisions.",
+      "in_context": "In this article, metrics-server provides the default CPU data that HPA uses, but it's insufficient for async workloads where CPU doesn't reflect actual load.",
+      "must_detect": true
+    },
+    {
+      "term": "Prometheus adapter",
+      "expansion": null,
+      "definition": "A bridge component that takes metrics collected by Prometheus (a popular monitoring system) and makes them available to Kubernetes in a format that autoscalers can use.",
+      "in_context": "In this article, the Prometheus adapter is deployed to expose RabbitMQ queue depth as a custom metric that HPA can use for scaling decisions.",
+      "must_detect": true
+    },
+    {
+      "term": "PromQL",
+      "expansion": "Prometheus Query Language",
+      "definition": "A specialized query language for retrieving and calculating metrics from Prometheus, a monitoring system. Similar to how SQL queries databases, PromQL queries monitoring data.",
+      "in_context": "In this article, PromQL expressions are used by the Prometheus adapter to calculate the queue depth metric from raw monitoring data.",
+      "must_detect": true
+    },
+    {
+      "term": "aggregation layer",
+      "expansion": null,
+      "definition": "A Kubernetes feature that lets you extend the main API with additional endpoints — like adding new sections to a menu without changing the original restaurant system.",
+      "in_context": "In this article, the aggregation layer is what allows the Prometheus adapter to serve custom metrics alongside Kubernetes' built-in APIs.",
+      "must_detect": true
+    },
+    {
+      "term": "RabbitMQ",
+      "expansion": null,
+      "definition": "A message broker — software that receives messages from one application and delivers them to another, like a post office for applications. It queues messages so they can be processed at the receiver's pace.",
+      "in_context": "In this article, RabbitMQ is the message queue whose backlog depth is used as the signal for when to scale worker pods up or down.",
+      "must_detect": true
+    }
+  ]
+}

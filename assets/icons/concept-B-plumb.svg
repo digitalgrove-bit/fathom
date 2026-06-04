@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Concept B: Plumb Line — a weighted line dropping into depth, with ripple rings where it enters -->
+  <defs>
+    <linearGradient id="bgB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#16213e"/>
+      <stop offset="100%" stop-color="#0a1628"/>
+    </linearGradient>
+  </defs>
+  <!-- Background rounded square -->
+  <rect width="128" height="128" rx="28" fill="url(#bgB)"/>
+  <!-- Water surface line -->
+  <path d="M 20 58 Q 35 52 50 58 Q 64 64 78 58 Q 92 52 108 58" stroke="#4fc3f7" stroke-width="2" fill="none" opacity="0.6" stroke-linecap="round"/>
+  <!-- Plumb line dropping down -->
+  <line x1="64" y1="24" x2="64" y2="88" stroke="#e0e0e0" stroke-width="2" stroke-dasharray="4 3" opacity="0.7"/>
+  <!-- Plumb weight (diamond shape) -->
+  <polygon points="64,88 56,96 64,108 72,96" fill="#4fc3f7"/>
+  <polygon points="64,90 58,96 64,106 70,96" fill="#81d4fa"/>
+  <!-- Ripple rings at water surface -->
+  <ellipse cx="64" cy="58" rx="12" ry="3" stroke="#4fc3f7" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <ellipse cx="64" cy="58" rx="22" ry="5" stroke="#4fc3f7" stroke-width="1" fill="none" opacity="0.3"/>
+  <!-- Top hook/anchor point -->
+  <circle cx="64" cy="24" r="4" fill="#e0e0e0" opacity="0.8"/>
+</svg>

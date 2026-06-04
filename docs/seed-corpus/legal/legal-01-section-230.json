@@ -1,0 +1,89 @@
+{
+  "id": "legal-01",
+  "source_url": "https://www.law.cornell.edu/wex/section_230",
+  "domain": "legal",
+  "description": "Cornell LII explainer on Section 230 of the Communications Decency Act and platform liability",
+
+  "skeleton": {
+    "title": "Section 230 of the Communications Decency Act: Platform Immunity and Content Moderation",
+    "url": "https://www.law.cornell.edu/wex/section_230",
+    "headings": [
+      "Section 230 of the Communications Decency Act",
+      "Overview",
+      "The Publisher vs. Distributor Distinction",
+      "Section 230(c)(1): Immunity Provision",
+      "Section 230(c)(2): Good Samaritan Protection",
+      "Key Court Interpretations",
+      "Zeran v. AOL (1997)",
+      "Force v. Facebook (2019)",
+      "Exceptions to Section 230",
+      "Current Reform Proposals"
+    ],
+    "intro_paragraphs": [
+      "Section 230 of the Communications Decency Act (CDA), codified at 47 U.S.C. § 230, provides internet platforms with broad immunity from liability for content posted by their users. Often called 'the twenty-six words that created the internet,' it has been the legal foundation enabling user-generated content platforms to operate at scale.",
+      "The statute contains two key provisions: subsection (c)(1) establishes that interactive computer services shall not be treated as the publisher or speaker of content provided by another information content provider, and subsection (c)(2) provides a 'Good Samaritan' defense for platforms that voluntarily moderate objectionable content.",
+      "This article examines the statutory text, its legislative history, landmark judicial interpretations, and the ongoing debate over whether Section 230's broad immunity remains appropriate in the era of algorithmic content recommendation."
+    ],
+    "meta_description": "Comprehensive guide to Section 230 of the Communications Decency Act, covering platform immunity, content moderation protections, and current reform debates."
+  },
+
+  "sample_chunk": "The distinction between publisher and distributor liability is central to understanding Section 230. At common law, a publisher (like a newspaper) exercises editorial control over content and bears strict liability for defamatory statements. A distributor (like a bookstore) merely conveys content and is liable only if it knew or had reason to know of the defamatory material. Before Section 230, courts grappled with whether online platforms should be treated as publishers or distributors. In Stratton Oakmont v. Prodigy (1995), a New York court held that Prodigy's content moderation practices made it a publisher — creating a perverse incentive against moderation. Section 230(c)(1) resolved this by establishing that no provider of an interactive computer service shall be treated as a publisher or speaker, regardless of whether it engages in moderation. The Fourth Circuit in Zeran v. AOL extended this to distributor liability as well, holding that Section 230 creates blanket immunity even when platforms have actual notice of harmful content.",
+
+  "expected_classification": {
+    "domain": "internet law / platform liability",
+    "audience_level": "intermediate",
+    "key_themes": ["Section 230", "platform immunity", "content moderation", "publisher liability"]
+  },
+
+  "expected_terms": [
+    {
+      "term": "strict liability",
+      "expansion": null,
+      "definition": "A legal standard where someone is held responsible for harm regardless of whether they intended it or were careless — if the harm happened, they're liable, period. No need to prove they did anything wrong beyond the act itself.",
+      "in_context": "In this article, strict liability is the standard that traditional publishers (like newspapers) face for defamatory content — they're responsible even if they didn't intend to publish something false.",
+      "must_detect": true
+    },
+    {
+      "term": "defamatory",
+      "expansion": null,
+      "definition": "Describing a false statement presented as fact that damages someone's reputation. A defamatory statement harms how others perceive the person — it's different from an opinion or criticism, which are generally protected speech.",
+      "in_context": "In this article, defamatory statements are the type of harmful user content that platforms historically feared liability for, which Section 230 now shields them from.",
+      "must_detect": true
+    },
+    {
+      "term": "distributor liability",
+      "expansion": null,
+      "definition": "A lower legal standard where someone who passes along content (like a bookstore selling books) is only responsible if they knew or should have known the content was harmful — unlike a publisher who is responsible regardless.",
+      "in_context": "In this article, the Zeran v. AOL ruling extended Section 230 immunity to cover distributor liability as well, meaning platforms aren't liable even when they have actual knowledge of harmful content posted by users.",
+      "must_detect": true
+    },
+    {
+      "term": "interactive computer service",
+      "expansion": null,
+      "definition": "The legal term Section 230 uses for any online platform that hosts or transmits content from multiple users — websites, social media, email providers, search engines, and essentially any internet service with user-generated content.",
+      "in_context": "In this article, 'interactive computer service' is the statutory term defining which platforms receive Section 230's immunity from liability for user-posted content.",
+      "must_detect": true
+    },
+    {
+      "term": "information content provider",
+      "expansion": null,
+      "definition": "The legal term for whoever actually creates or develops content — the person who wrote the post, not the platform that hosts it. Section 230 immunity only applies to platforms, not to the people who create the content.",
+      "in_context": "In this article, the distinction between the platform (interactive computer service) and the content creator (information content provider) is what Section 230 relies on — the platform isn't liable for the creator's content.",
+      "must_detect": true
+    },
+    {
+      "term": "Good Samaritan",
+      "expansion": null,
+      "definition": "In this legal context, a protection for platforms that voluntarily try to remove harmful content — the law rewards their effort by not treating moderation as proof of editorial control that would make them liable as publishers.",
+      "in_context": "In this article, the Good Samaritan defense in Section 230(c)(2) ensures platforms aren't punished for moderating content — solving the perverse incentive the Stratton Oakmont ruling created.",
+      "must_detect": true
+    },
+    {
+      "term": "common law",
+      "expansion": null,
+      "definition": "Law that develops through court decisions and precedent rather than through legislation passed by a government body. Judges build common law by ruling on cases, and those rulings guide future cases.",
+      "in_context": "In this article, common law publisher and distributor categories are the pre-existing legal framework that Section 230 overrode for online platforms.",
+      "must_detect": true
+    }
+  ]
+}

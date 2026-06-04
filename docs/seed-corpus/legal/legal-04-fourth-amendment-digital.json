@@ -1,0 +1,82 @@
+{
+  "id": "legal-04",
+  "source_url": "https://www.law.cornell.edu/wex/fourth_amendment_digital_privacy",
+  "domain": "legal",
+  "description": "Legal analysis of Fourth Amendment protections applied to digital data and cell phone location tracking",
+
+  "skeleton": {
+    "title": "The Fourth Amendment in the Digital Age: Cell Phone Location Data and the Third-Party Doctrine",
+    "url": "https://www.law.cornell.edu/wex/fourth_amendment_digital_privacy",
+    "headings": [
+      "The Fourth Amendment in the Digital Age",
+      "Traditional Fourth Amendment Framework",
+      "The Reasonable Expectation of Privacy Test",
+      "The Third-Party Doctrine",
+      "Smith v. Maryland and Pen Registers",
+      "Cell-Site Location Information (CSLI)",
+      "Carpenter v. United States (2018)",
+      "Geofence Warrants",
+      "The Mosaic Theory",
+      "Implications for Digital Privacy"
+    ],
+    "intro_paragraphs": [
+      "The Fourth Amendment protects against unreasonable searches and seizures, but its application to digital data has challenged courts to reconsider doctrines developed in the era of physical searches. When police access cell phone location records, email metadata, or cloud-stored files, does it constitute a 'search' requiring a warrant?",
+      "For decades, the third-party doctrine held that individuals have no reasonable expectation of privacy in information voluntarily shared with third parties. Under this reasoning, bank records, phone numbers dialed, and other data held by service providers were accessible to law enforcement without a warrant.",
+      "The Supreme Court's landmark decision in Carpenter v. United States (2018) disrupted this framework, holding that accessing seven days of historical cell-site location information constitutes a search under the Fourth Amendment, requiring a warrant supported by probable cause."
+    ],
+    "meta_description": "Analysis of Fourth Amendment digital privacy protections, the third-party doctrine, and the Supreme Court's Carpenter decision on cell phone location data."
+  },
+
+  "sample_chunk": "Under the third-party doctrine established in Smith v. Maryland (1979), the Supreme Court held that individuals have no reasonable expectation of privacy in information voluntarily conveyed to third parties. In that case, the Court found no Fourth Amendment protection for pen register data — the phone numbers a person dials — because the caller voluntarily shared that information with the telephone company. Carpenter v. United States marked a significant departure. Chief Justice Roberts, writing for the 5-4 majority, held that cell-site location information (CSLI) — the records generated when a cell phone connects to nearby cell towers — is qualitatively different from traditional third-party records. The pervasive and automated nature of CSLI collection means individuals do not truly 'voluntarily' share this data, and the comprehensive location chronicle it provides implicates privacy interests of constitutional dimension. The Court applied the mosaic theory, reasoning that the aggregation of location data points over time reveals an intimate portrait of daily life that no single data point could provide.",
+
+  "expected_classification": {
+    "domain": "constitutional law / digital privacy",
+    "audience_level": "intermediate",
+    "key_themes": ["Fourth Amendment", "digital privacy", "third-party doctrine", "cell phone tracking"]
+  },
+
+  "expected_terms": [
+    {
+      "term": "third-party doctrine",
+      "expansion": null,
+      "definition": "A legal principle that says you give up your privacy rights over information you share with someone else (a company, a bank, a phone provider). If you voluntarily handed over the data, the government can access it without a warrant.",
+      "in_context": "In this article, the third-party doctrine is the pre-Carpenter legal framework that allowed law enforcement to access phone records, bank records, and other data held by service providers without a warrant.",
+      "must_detect": true
+    },
+    {
+      "term": "pen register",
+      "expansion": null,
+      "definition": "A device or system that records the phone numbers dialed from a particular phone line — it captures who you called and when, but not the content of the conversation.",
+      "in_context": "In this article, pen register data (phone numbers dialed) was the type of third-party information at issue in Smith v. Maryland, where the Court ruled it had no Fourth Amendment protection.",
+      "must_detect": true
+    },
+    {
+      "term": "cell-site location information",
+      "expansion": null,
+      "definition": "Records that show which cell phone towers your phone connected to and when — essentially a log of your approximate location over time, generated automatically whenever your phone is on.",
+      "in_context": "In this article, cell-site location information is the type of data the Carpenter Court found to be constitutionally protected despite the third-party doctrine, because it creates a comprehensive record of a person's movements.",
+      "must_detect": true
+    },
+    {
+      "term": "CSLI",
+      "expansion": "cell-site location information",
+      "definition": "Records that show which cell phone towers your phone connected to and when — essentially a log of your approximate location over time, generated automatically whenever your phone is on.",
+      "in_context": "In this article, CSLI is the abbreviation for the location records at the center of the Carpenter decision.",
+      "must_detect": true
+    },
+    {
+      "term": "probable cause",
+      "expansion": null,
+      "definition": "The legal standard for getting a search warrant — there must be enough factual evidence to make a reasonable person believe that a crime has been or is being committed and that the search will turn up relevant evidence.",
+      "in_context": "In this article, probable cause is the standard the Carpenter Court requires law enforcement to meet before accessing cell-site location records, replacing the lower standard that the third-party doctrine had allowed.",
+      "must_detect": true
+    },
+    {
+      "term": "mosaic theory",
+      "expansion": null,
+      "definition": "A legal approach that evaluates surveillance by looking at the cumulative effect of data collection over time, rather than any single data point. Individual pieces of data may be harmless, but assembled together they reveal a detailed picture of someone's life.",
+      "in_context": "In this article, the mosaic theory is the reasoning the Carpenter Court used — no single cell tower ping reveals much, but weeks of CSLI data assembled together create an intimate portrait of daily movements that deserves constitutional protection.",
+      "must_detect": true
+    }
+  ]
+}

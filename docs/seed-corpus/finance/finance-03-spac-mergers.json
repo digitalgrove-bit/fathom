@@ -1,0 +1,96 @@
+{
+  "id": "finance-03",
+  "source_url": "https://www.sec.gov/education/capitalraising/building-blocks/spac",
+  "domain": "finance",
+  "description": "SEC investor education page on SPACs, de-SPAC transactions, and associated risks",
+
+  "skeleton": {
+    "title": "SPACs: What You Need to Know About Special Purpose Acquisition Companies",
+    "url": "https://www.sec.gov/education/capitalraising/building-blocks/spac",
+    "headings": [
+      "SPACs: Special Purpose Acquisition Companies",
+      "What Is a SPAC?",
+      "How SPACs Work",
+      "The SPAC IPO",
+      "The De-SPAC Transaction",
+      "PIPE Financing",
+      "Sponsor Economics and Promote",
+      "Redemption Rights",
+      "Dilution Risks",
+      "Regulatory Developments"
+    ],
+    "intro_paragraphs": [
+      "A Special Purpose Acquisition Company (SPAC) is a shell company formed solely to raise capital through an initial public offering (IPO) for the purpose of acquiring an existing private company. SPACs have no commercial operations — they exist only to find and merge with a target company, taking it public without the traditional IPO process.",
+      "The SPAC's founders (sponsors) typically have 18-24 months after the IPO to identify and complete a merger — known as a 'de-SPAC' transaction. If no target is found within the deadline, the SPAC must return the IPO proceeds to investors.",
+      "While SPACs offer private companies a faster path to public markets, investors face unique risks including sponsor dilution, the promote structure, and the limited information available before the de-SPAC vote."
+    ],
+    "meta_description": "SEC investor guide to SPACs: how special purpose acquisition companies work, de-SPAC mergers, sponsor economics, dilution risks, and investor protections."
+  },
+
+  "sample_chunk": "SPAC sponsors typically receive a 'promote' — a block of founder shares equal to 20% of the post-IPO shares outstanding, purchased for a nominal price before the IPO. This means public investors' economic interest is immediately diluted by 20% at the time of the de-SPAC merger. Additional dilution often comes from PIPE (Private Investment in Public Equity) financing, where institutional investors are offered shares at a discount to fund the merger when the trust account alone is insufficient. If significant numbers of public shareholders exercise their redemption rights — withdrawing their pro rata share of the trust at approximately $10 per share — the remaining shareholders bear greater dilution from both the promote and PIPE shares. The effective per-share cost of the acquired company can be substantially higher than the $10 IPO price once these dilution mechanics are accounted for. The SEC has proposed new rules requiring enhanced disclosures around dilution, sponsor compensation, and projections used in de-SPAC transactions.",
+
+  "expected_classification": {
+    "domain": "corporate finance / capital markets",
+    "audience_level": "intermediate",
+    "key_themes": ["SPACs", "IPO alternatives", "investor dilution", "regulatory oversight"]
+  },
+
+  "expected_terms": [
+    {
+      "term": "SPAC",
+      "expansion": "Special Purpose Acquisition Company",
+      "definition": "A company with no actual business operations that raises money from investors through a stock market listing, then uses that money to buy and merge with a private company — essentially a shortcut for the private company to become publicly traded.",
+      "in_context": "In this article, SPACs are the central topic — the article examines how they work, their economics, and the dilution risks that investors face.",
+      "must_detect": true
+    },
+    {
+      "term": "promote",
+      "expansion": null,
+      "definition": "The block of shares (typically 20% of all shares) that SPAC founders receive for a very small price before the public offering. It's their compensation for organizing the deal, but it comes at the expense of public investors whose ownership stake is reduced.",
+      "in_context": "In this article, the promote is the primary source of dilution for public investors — the sponsors get 20% of the company essentially for free, which reduces the value of every other share.",
+      "must_detect": true
+    },
+    {
+      "term": "PIPE",
+      "expansion": "Private Investment in Public Equity",
+      "definition": "A financing arrangement where large institutional investors buy shares at a discounted price in a company that is already (or about to be) publicly traded. The money raised supplements what's needed to complete the deal.",
+      "in_context": "In this article, PIPE financing is the additional capital raised to fund the de-SPAC merger when the trust account isn't enough, creating another source of dilution for existing shareholders.",
+      "must_detect": true
+    },
+    {
+      "term": "de-SPAC",
+      "expansion": null,
+      "definition": "The merger transaction where a SPAC combines with the target private company, effectively taking the private company public. It's the event the SPAC was created for — after it completes, the shell company becomes the operating business.",
+      "in_context": "In this article, the de-SPAC transaction is the merger event that triggers all the dilution mechanics — the promote, PIPE shares, and redemption rights all interact at this point.",
+      "must_detect": true
+    },
+    {
+      "term": "redemption rights",
+      "expansion": null,
+      "definition": "The option SPAC investors have to get their money back (typically around $10 per share from the trust account) instead of going through with the merger. It's an exit door — if you don't like the target company, you can withdraw your investment.",
+      "in_context": "In this article, redemption rights provide investor protection but create a problem: when many investors redeem, the remaining shareholders suffer greater dilution from the promote and PIPE shares.",
+      "must_detect": true
+    },
+    {
+      "term": "trust account",
+      "expansion": null,
+      "definition": "A bank account where the money raised in the SPAC's IPO is held until the merger happens. The funds are held in trust and can only be used for the acquisition or returned to investors if no deal is completed.",
+      "in_context": "In this article, the trust account holds the IPO proceeds, and its insufficiency for funding the full merger is what triggers the need for additional PIPE financing.",
+      "must_detect": true
+    },
+    {
+      "term": "pro rata",
+      "expansion": null,
+      "definition": "In proportion to one's share. If you own 1% of the shares, your pro rata portion of a $100 million trust is $1 million. Each investor gets back an amount proportional to their ownership stake.",
+      "in_context": "In this article, pro rata describes how redemption works — each redeeming shareholder receives their proportional share of the trust account, approximately $10 per share.",
+      "must_detect": true
+    },
+    {
+      "term": "dilution",
+      "expansion": null,
+      "definition": "A reduction in the value of each existing share caused by issuing new shares. When more shares are created (for sponsors, PIPE investors, etc.), each share represents a smaller piece of the total company, reducing its value.",
+      "in_context": "In this article, dilution from the sponsor promote, PIPE financing, and warrant exercises is the central investor risk — the effective cost per share can end up far higher than the $10 IPO price.",
+      "must_detect": true
+    }
+  ]
+}
